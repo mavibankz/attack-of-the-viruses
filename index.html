@@ -1,0 +1,2807 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17603d">
+  <title>Attack of the Viruses | Plant Cell Map</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="home-screen" id="home-screen" aria-labelledby="home-title">
+    <div class="bacteria-field" aria-hidden="true">
+      <span class="home-bacterium home-bacterium--one"><i></i><i></i><i></i></span>
+      <span class="home-bacterium home-bacterium--two"><i></i><i></i><i></i></span>
+      <span class="home-bacterium home-bacterium--three"><i></i><i></i><i></i></span>
+      <span class="home-bacterium home-bacterium--four"><i></i><i></i><i></i></span>
+      <span class="home-bacterium home-bacterium--five"><i></i><i></i><i></i></span>
+      <span class="home-bacterium home-bacterium--six"><i></i><i></i><i></i></span>
+    </div>
+    <div class="home-card">
+      <p class="home-kicker">A microscopic survival adventure</p>
+      <h1 class="home-title" id="home-title" aria-label="Attack of the Viruses">
+        <span data-text="ATTACK" aria-hidden="true">ATTACK</span>
+        <span class="home-title-of" data-text="OF THE" aria-hidden="true">OF THE</span>
+        <span data-text="VIRUSES" aria-hidden="true">VIRUSES</span>
+      </h1>
+      <p class="home-message" id="home-message" aria-live="polite">Six wild cell worlds. One tiny hero. Keep moving.</p>
+      <div class="home-actions">
+        <button class="home-button home-button--play" id="home-play" type="button">Play</button>
+        <button class="home-button home-button--restart" id="home-restart" type="button">Restart</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="page">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span> FIELD NOTES <span aria-hidden="true">/</span> BIOLOGY</div>
+      <div class="top-note">A little closer to the living world</div>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div class="eyebrow">Interactive learning map</div>
+      <h1 id="page-title">Inside a plant cell</h1>
+      <p>Every part has a purpose. Choose a numbered marker or organelle to explore the tiny structures that keep a plant cell alive.</p>
+    </section>
+
+    <section class="atlas" aria-label="Interactive plant cell map">
+      <div class="map-column">
+        <div class="map-heading">
+          <h2>Plant cell map</h2>
+          <span class="map-hint">A village-sized view of a living cell</span>
+        </div>
+        <div class="map-frame">
+          <svg class="cell-map cell-map-3d" viewBox="80 105 1140 760" role="img" aria-labelledby="cell-3d-title cell-3d-description" preserveAspectRatio="xMidYMid meet">
+            <title id="cell-3d-title">Three-dimensional cutaway map of a plant cell</title>
+            <desc id="cell-3d-description">A colorful, dimensional plant cell cutaway. Its thick green cell wall surrounds the membrane and cytoplasm, with labeled nucleus, nucleolus, endoplasmic reticulum, ribosomes, chloroplasts, mitochondrion, central vacuole, Golgi apparatus, and calcium crystals.</desc>
+            <defs>
+              <linearGradient id="cell3d-wall-front" x1="0" y1="0" x2="0.9" y2="1">
+                <stop offset="0" stop-color="#b5d65f"/>
+                <stop offset=".35" stop-color="#77b64a"/>
+                <stop offset="1" stop-color="#338642"/>
+              </linearGradient>
+              <linearGradient id="cell3d-wall-side" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#218246"/>
+                <stop offset=".45" stop-color="#116737"/>
+                <stop offset="1" stop-color="#0b512f"/>
+              </linearGradient>
+              <linearGradient id="cell3d-inner-wall" x1="0" y1="0" x2=".8" y2="1">
+                <stop offset="0" stop-color="#f8f6cd"/>
+                <stop offset=".5" stop-color="#d9e996"/>
+                <stop offset="1" stop-color="#a8d266"/>
+              </linearGradient>
+              <linearGradient id="cell3d-cytoplasm" x1=".2" y1="0" x2=".8" y2="1">
+                <stop offset="0" stop-color="#f7f8d9"/>
+                <stop offset=".55" stop-color="#e7f2b7"/>
+                <stop offset="1" stop-color="#c5e08f"/>
+              </linearGradient>
+              <linearGradient id="cell3d-vacuole" x1=".15" y1="0" x2=".82" y2="1">
+                <stop offset="0" stop-color="#c2eafa"/>
+                <stop offset=".45" stop-color="#83cbe9"/>
+                <stop offset="1" stop-color="#429aca"/>
+              </linearGradient>
+              <linearGradient id="cell3d-nucleus" x1=".15" y1="0" x2=".85" y2="1">
+                <stop offset="0" stop-color="#ffad75"/>
+                <stop offset=".5" stop-color="#f2734f"/>
+                <stop offset="1" stop-color="#c9444b"/>
+              </linearGradient>
+              <linearGradient id="cell3d-golgi" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffe257"/>
+                <stop offset=".48" stop-color="#ffae13"/>
+                <stop offset="1" stop-color="#e66b08"/>
+              </linearGradient>
+              <linearGradient id="cell3d-chloro" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#b6e752"/>
+                <stop offset=".5" stop-color="#57ad43"/>
+                <stop offset="1" stop-color="#287d3d"/>
+              </linearGradient>
+              <linearGradient id="cell3d-mito" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e8f4ec"/>
+                <stop offset=".55" stop-color="#9ed7d0"/>
+                <stop offset="1" stop-color="#71b4bd"/>
+              </linearGradient>
+              <filter id="cell3d-shadow" x="-30%" y="-30%" width="170%" height="180%">
+                <feDropShadow dx="3" dy="13" stdDeviation="13" flood-color="#234e32" flood-opacity=".28"/>
+              </filter>
+              <filter id="cell3d-organ-shadow" x="-30%" y="-30%" width="170%" height="180%">
+                <feDropShadow dx="2" dy="7" stdDeviation="6" flood-color="#365540" flood-opacity=".23"/>
+              </filter>
+              <pattern id="cell3d-wall-grain" width="38" height="32" patternUnits="userSpaceOnUse">
+                <path d="M5 8q7-7 14 0t14 0M-8 26q7-7 14 0t14 0t14 0" fill="none" stroke="#e0ef9d" stroke-width="2" opacity=".23"/>
+                <circle cx="27" cy="21" r="2" fill="#105c35" opacity=".18"/>
+              </pattern>
+              <pattern id="cell3d-ribosome-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+                <circle cx="3" cy="3" r="2.2" fill="#276eac"/>
+                <circle cx="9" cy="8" r="1.6" fill="#5a9ed0"/>
+              </pattern>
+            </defs>
+
+            <rect width="1300" height="1000" fill="#f7f6ec"/>
+            <ellipse cx="648" cy="843" rx="484" ry="62" fill="#667a54" opacity=".12"/>
+
+            <g filter="url(#cell3d-shadow)">
+              <path d="M1060 182Q1118 168 1155 198L1152 711Q1138 759 1086 784L1062 786Z" fill="url(#cell3d-wall-side)" stroke="#0d5d34" stroke-width="7"/>
+              <path d="M1095 646L1152 711L1152 744Q1137 793 1080 820Q1032 842 977 836L276 812Q201 803 158 764L182 704Q211 744 273 748L376 738L490 753L603 739L721 756L836 739L951 752Q1014 750 1047 730Z" fill="url(#cell3d-wall-side)" stroke="#0d5d34" stroke-width="7"/>
+              <path d="M150 236Q160 184 218 164L336 151L444 164L554 146L692 161L808 150L922 169L1038 157Q1086 170 1091 218L1084 326L1098 435L1084 542L1095 646Q1094 703 1047 730L951 752L836 739L721 756L603 739L490 753L376 738L273 748Q211 744 182 704L164 612L174 511L155 405L170 309Z" fill="url(#cell3d-wall-front)" stroke="#256e38" stroke-width="11"/>
+              <path d="M150 236Q160 184 218 164L336 151L444 164L554 146L692 161L808 150L922 169L1038 157Q1086 170 1091 218L1084 326L1098 435L1084 542L1095 646Q1094 703 1047 730L951 752L836 739L721 756L603 739L490 753L376 738L273 748Q211 744 182 704L164 612L174 511L155 405L170 309Z" fill="url(#cell3d-wall-grain)" opacity=".8"/>
+              <path d="M182 242Q194 206 238 193L339 181L447 192L556 176L692 190L807 179L918 197L1027 185Q1052 196 1055 226L1048 329L1063 436L1047 539L1060 644Q1059 680 1027 701L944 723L836 710L722 727L605 711L491 725L377 710L276 719Q232 716 209 686L194 610L204 510L186 405L198 310Z" fill="url(#cell3d-inner-wall)" stroke="#e6f4a8" stroke-width="8"/>
+              <path d="M207 254Q220 222 252 217L342 207L449 216L558 201L691 215L807 204L916 221L1007 210Q1024 218 1025 239L1019 332L1034 436L1019 536L1031 642Q1030 661 1008 676L937 696L836 683L722 700L606 683L493 698L378 681L278 691Q250 688 235 668L222 606L232 508L216 405L226 311Z" fill="url(#cell3d-cytoplasm)" stroke="#fffde0" stroke-width="7"/>
+            </g>
+
+            <g filter="url(#cell3d-organ-shadow)">
+              <path d="M679 246C733 211 850 220 903 255C959 292 973 343 962 400C951 457 976 512 951 573C927 633 863 669 799 650C749 636 718 599 685 564C657 535 640 490 648 441C657 392 628 350 636 307C641 278 655 260 679 246Z" fill="url(#cell3d-vacuole)" stroke="#438bb9" stroke-width="7"/>
+              <path d="M681 262C726 232 843 236 894 269C939 299 953 342 943 393C933 449 958 508 935 562C916 607 861 646 806 629C754 613 724 572 699 546C674 519 661 482 668 439C676 392 649 352 655 310C659 287 666 271 681 262Z" fill="none" stroke="#d7f4ff" stroke-width="8" opacity=".7"/>
+              <path d="M704 279Q775 249 852 278M688 313Q736 292 779 304M701 575Q751 615 806 621" fill="none" stroke="#eafaff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+
+              <path d="M305 326C322 287 377 264 419 278C458 291 476 330 467 367C458 408 423 432 384 427C345 422 309 396 300 364C296 350 299 337 305 326Z" fill="#a3424a" opacity=".32"/>
+              <path d="M288 310C304 271 360 249 403 263C446 276 464 315 455 353C446 394 410 417 371 412C332 407 296 381 287 349C283 335 282 322 288 310Z" fill="url(#cell3d-nucleus)" stroke="#c64c45" stroke-width="7"/>
+              <path d="M300 310C317 280 361 263 396 273C431 283 449 315 442 346C434 379 406 399 373 395C339 391 309 369 301 343C297 331 296 320 300 310Z" fill="none" stroke="#ffd0a0" stroke-width="5" opacity=".8"/>
+              <ellipse cx="369" cy="327" rx="27" ry="23" fill="#a54486" stroke="#f19ac3" stroke-width="6"/>
+              <ellipse cx="369" cy="327" rx="13" ry="11" fill="#672d79"/>
+
+              <path d="M277 294C290 271 313 257 335 251M278 316C290 280 318 264 345 259M278 340C285 302 314 277 350 269M285 365C292 325 320 292 357 279M302 390C306 350 332 310 368 286M329 407C330 367 350 323 382 287M360 413C358 374 374 324 399 286M391 409C388 369 399 322 416 291M421 395C418 356 424 321 435 304" fill="none" stroke="#e05b46" stroke-width="8" stroke-linecap="round"/>
+              <path d="M276 305C292 275 313 262 333 255M277 329C288 295 316 271 347 264M285 353C294 317 319 286 353 274M304 382C310 346 334 305 364 283M337 402C338 361 357 319 380 286M372 405C370 366 384 323 402 287M404 398C402 363 411 324 423 294" fill="none" stroke="#ff9a61" stroke-width="3.5" stroke-linecap="round" opacity=".9"/>
+              <g fill="#4c83b6" stroke="#e6f1dc" stroke-width="2">
+                <circle cx="291" cy="293" r="5"/><circle cx="306" cy="274" r="5"/><circle cx="327" cy="267" r="5"/>
+                <circle cx="287" cy="323" r="5"/><circle cx="300" cy="306" r="5"/><circle cx="316" cy="289" r="5"/>
+                <circle cx="294" cy="350" r="5"/><circle cx="310" cy="333" r="5"/><circle cx="326" cy="310" r="5"/>
+                <circle cx="311" cy="379" r="5"/><circle cx="330" cy="357" r="5"/><circle cx="345" cy="335" r="5"/>
+                <circle cx="342" cy="393" r="5"/><circle cx="357" cy="371" r="5"/><circle cx="373" cy="349" r="5"/>
+                <circle cx="382" cy="395" r="5"/><circle cx="392" cy="370" r="5"/><circle cx="405" cy="344" r="5"/>
+                <circle cx="419" cy="381" r="5"/><circle cx="426" cy="354" r="5"/>
+              </g>
+
+              <g transform="translate(533 541) rotate(-17)">
+                <path d="M-69 7C-62-23-33-36 0-33C31-31 60-16 68 7C74 26 54 39 21 41L-30 37C-57 34-74 24-69 7Z" fill="#9c514e" opacity=".28" transform="translate(0 11)"/>
+                <path d="M-72 0C-66-29-35-42-2-39C32-37 62-22 70 1C76 21 54 37 19 39L-32 35C-58 32-77 18-72 0Z" fill="url(#cell3d-mito)" stroke="#578e96" stroke-width="6"/>
+                <path d="M-54-4Q-37-26-23-2T5-3T32-4T54 4M-47 20Q-31-1-14 19T16 15T45 20" fill="none" stroke="#f1fbdf" stroke-width="6" stroke-linecap="round"/>
+              </g>
+              <g transform="translate(250 532) rotate(15)">
+                <path d="M-58 0C-54-25-30-36-2-34C28-32 53-18 60 2C65 20 47 33 16 35L-25 32C-47 29-62 16-58 0Z" fill="url(#cell3d-mito)" stroke="#578e96" stroke-width="5"/>
+                <path d="M-43-2Q-29-20-15-1T11-3T39 4M-36 18Q-19 0-3 17T28 18" fill="none" stroke="#f1fbdf" stroke-width="5" stroke-linecap="round"/>
+              </g>
+
+              <g transform="translate(536 435)">
+                <path d="M-60-8C-58-30-34-43-8-41C18-39 46-31 56-10C64 8 52 33 28 38C2 45-36 39-53 22C-61 14-63 2-60-8Z" fill="url(#cell3d-chloro)" stroke="#377c3d" stroke-width="6"/>
+                <path d="M-42-8Q-28-25-15-5T11-9T36-6M-42 12Q-25-3-7 15T25 13" fill="none" stroke="#d9f47c" stroke-width="7" stroke-linecap="round"/>
+                <path d="M-48-18Q-27-33-6-21T34-20" fill="none" stroke="#eef8b0" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <g transform="translate(520 628) rotate(-10)">
+                <path d="M-51-8C-48-27-27-37-4-35C23-34 45-20 50-2C55 16 37 30 12 32L-23 29C-43 26-55 10-51-8Z" fill="url(#cell3d-chloro)" stroke="#377c3d" stroke-width="5"/>
+                <path d="M-34-6Q-20-22-7-4T20-7M-33 12Q-18-1-1 14T27 12" fill="none" stroke="#d9f47c" stroke-width="6" stroke-linecap="round"/>
+              </g>
+
+              <g transform="translate(685 549)">
+                <path d="M-74 17C-67 4-50-1-35 5C-29-9-13-13 0-5C10-19 28-17 36-4C57-8 70 2 73 16C76 32 59 39 41 36C25 47 8 43-3 36C-18 46-36 39-41 31C-58 37-77 31-74 17Z" fill="url(#cell3d-golgi)" stroke="#df7707" stroke-width="5"/>
+                <path d="M-65 12C-40 0-18 3 0 12S39 22 63 10M-56 24C-31 13-13 15 5 24S39 32 54 22" fill="none" stroke="#ffe985" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="-52" cy="-2" r="9" fill="#f28a13"/><circle cx="51" cy="-5" r="8" fill="#f5a31b"/><circle cx="69" cy="29" r="6" fill="#ed7811"/>
+              </g>
+
+              <g transform="translate(645 289)">
+                <path d="M-18 0Q-16-16-2-18Q14-19 18-4Q19 11 4 14Q-12 14-18 0Z" fill="#cf4b96" stroke="#f9deea" stroke-width="4"/>
+                <path d="M7 25Q9 11 21 11Q34 11 36 24Q36 37 23 38Q9 37 7 25Z" fill="#d64d92" stroke="#f9deea" stroke-width="4"/>
+                <circle cx="77" cy="-17" r="7" fill="#3c84b8" stroke="#eff4dc" stroke-width="3"/>
+                <circle cx="99" cy="8" r="6" fill="#3c84b8" stroke="#eff4dc" stroke-width="3"/>
+              </g>
+
+              <g transform="translate(930 590)">
+                <path d="M-39 2L-12-47L1-1L22-35L42 11L13 34L-20 32Z" fill="#f4faf4" stroke="#73a9ae" stroke-width="5"/>
+                <path d="M-12-47L-5 24M22-35L5 12M-39 2L13 34" fill="none" stroke="#bce2e5" stroke-width="4"/>
+              </g>
+              <g transform="translate(973 620)">
+                <path d="M0-42L38 0L0 40L-38 0Z" fill="#edf6dc" stroke="#70a56a" stroke-width="5"/>
+                <path d="M0-42V40M-38 0H38M-25-25L25 25M25-25L-25 25" stroke="#b4d79a" stroke-width="3"/>
+              </g>
+
+              <g fill="url(#cell3d-ribosome-dots)">
+                <path d="M438 458Q457 447 475 460L467 479Q450 486 435 476Z"/>
+                <path d="M463 504Q481 491 501 504L493 523Q476 531 460 519Z"/>
+                <path d="M567 363Q584 351 601 364L594 382Q577 389 563 378Z"/>
+                <path d="M591 471Q608 460 625 472L618 490Q601 497 587 486Z"/>
+                <path d="M438 586Q455 575 471 586L464 603Q449 610 435 599Z"/>
+              </g>
+            </g>
+
+            <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="750" fill="#244b34" stroke="#f7f6ec" stroke-width="5" paint-order="stroke">
+              <text x="365" y="235" text-anchor="middle" font-size="17" letter-spacing="1.3">NUCLEUS</text>
+              <text x="369" y="356" text-anchor="middle" font-size="11" letter-spacing=".7">NUCLEOLUS</text>
+              <text x="284" y="458" text-anchor="middle" font-size="13" letter-spacing=".7">ROUGH ER</text>
+              <text x="521" y="491" text-anchor="middle" font-size="13" letter-spacing=".5">CHLOROPLAST</text>
+              <text x="250" y="592" text-anchor="middle" font-size="12" letter-spacing=".4">MITOCHONDRION</text>
+              <text x="684" y="610" text-anchor="middle" font-size="13" letter-spacing=".5">GOLGI APPARATUS</text>
+              <text x="800" y="458" text-anchor="middle" font-size="18" letter-spacing="1.5">CENTRAL VACUOLE</text>
+              <text x="800" y="481" text-anchor="middle" font-size="12" font-weight="600">water &amp; storage</text>
+              <text x="567" y="334" text-anchor="middle" font-size="12" letter-spacing=".5">RIBOSOMES</text>
+              <text x="926" y="661" text-anchor="middle" font-size="11">CRYSTALS</text>
+              <text x="622" y="767" text-anchor="middle" font-size="16" letter-spacing="1.5">CELL WALL</text>
+              <text x="1015" y="465" text-anchor="middle" font-size="12" letter-spacing=".5" transform="rotate(90 1015 465)">CELL MEMBRANE</text>
+            </g>
+            <path d="M622 747V718" stroke="#477544" stroke-width="2.5"/>
+            <path d="M1002 428H973" stroke="#477544" stroke-width="2.5"/>
+            <g class="ribosome-entry" aria-hidden="true">
+              <circle class="ribosome-entry-halo" cx="645" cy="292" r="52"/>
+            </g>
+          </svg>
+          <button class="ribosome-enter-button" id="ribosome-entry" type="button" aria-label="Start the journey at the Ribosome Outlands">START</button>
+          <button class="chloroplast-enter-button stage-entry-button" id="chloroplast-entry" type="button" disabled aria-label="Stage 2: Chloroplast Ice Lands, reached by bridge">STAGE 2</button>
+          <button class="golgi-enter-button stage-entry-button" id="golgi-entry" type="button" disabled aria-label="Stage 3: Golgi Desert, reached by bridge">STAGE 3</button>
+          <button class="cell-wall-enter-button stage-entry-button" id="cell-wall-entry" type="button" disabled aria-label="Stage 4: Cell Wall Maze, reached by bridge">STAGE 4</button>
+          <button class="crystals-enter-button stage-entry-button" id="crystals-entry" type="button" disabled aria-label="Stage 5: Floating Crystal Fields, reached by bridge">STAGE 5</button>
+          <button class="mitochondrion-enter-button stage-entry-button" id="mitochondrion-entry" type="button" disabled aria-label="Final destination: Mitochondrion">FINISH</button>
+          <svg class="cell-map" viewBox="0 0 1000 824" role="img" aria-labelledby="cell-map-title cell-map-description">
+            <title id="cell-map-title">A village map shaped like a plant cell</title>
+            <desc id="cell-map-description">The cell wall outlines a green map. The nucleus is a town hall, the central vacuole is a lake, chloroplasts are gardens, mitochondria are power stations, and ribosomes are small workshops.</desc>
+            <defs>
+              <pattern id="map-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                <path d="M32 0H0V32" fill="none" stroke="#718a5b" stroke-width="1" opacity=".12"/>
+              </pattern>
+              <pattern id="cell-wall-stripe" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                <rect width="14" height="14" fill="#709653"/>
+                <path d="M0 0V14" stroke="#b3cb7c" stroke-width="5" opacity=".75"/>
+              </pattern>
+              <linearGradient id="vacuole-water" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#b6e2dc"/>
+                <stop offset="1" stop-color="#6fb8b1"/>
+              </linearGradient>
+              <filter id="map-shadow" x="-30%" y="-30%" width="160%" height="170%">
+                <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#3d583e" flood-opacity=".17"/>
+              </filter>
+            </defs>
+            <rect width="1000" height="824" fill="#f3f0df"/>
+            <rect width="1000" height="824" fill="url(#map-grid)"/>
+            <path d="M157 135Q213 96 298 112L407 104Q487 91 568 111L704 103Q781 105 826 151L887 209Q907 252 887 318L903 405Q920 474 885 529L868 624Q847 676 784 694L680 716Q604 739 522 715L416 731Q350 731 293 705L205 701Q150 685 132 633L107 552Q89 494 109 432L99 340Q90 268 121 213Z" fill="#85a970" stroke="#527c4e" stroke-width="13" filter="url(#map-shadow)"/>
+            <path d="M157 135Q213 96 298 112L407 104Q487 91 568 111L704 103Q781 105 826 151L887 209Q907 252 887 318L903 405Q920 474 885 529L868 624Q847 676 784 694L680 716Q604 739 522 715L416 731Q350 731 293 705L205 701Q150 685 132 633L107 552Q89 494 109 432L99 340Q90 268 121 213Z" fill="url(#cell-wall-stripe)" opacity=".74"/>
+            <path d="M165 150Q225 118 299 130L407 121Q486 109 563 128L696 120Q768 122 809 164L870 219Q887 257 870 317L886 405Q900 469 870 520L852 615Q833 657 778 674L677 696Q601 716 523 695L416 711Q352 711 299 687L209 683Q165 669 148 625L124 549Q107 493 126 435L116 340Q108 274 136 221Z" fill="#e6edc9" stroke="#f8f5e8" stroke-width="8"/>
+            <path d="M165 150Q225 118 299 130L407 121Q486 109 563 128L696 120Q768 122 809 164L870 219Q887 257 870 317L886 405Q900 469 870 520L852 615Q833 657 778 674L677 696Q601 716 523 695L416 711Q352 711 299 687L209 683Q165 669 148 625L124 549Q107 493 126 435L116 340Q108 274 136 221Z" fill="url(#map-grid)" opacity=".85"/>
+
+            <path d="M548 217C665 178 795 228 825 323C849 400 804 525 752 590C704 648 593 646 545 584C500 526 510 431 511 350C512 293 510 239 548 217Z" fill="url(#vacuole-water)" stroke="#4f9a92" stroke-width="7"/>
+            <path d="M563 242C644 211 770 250 791 327M535 385Q566 361 596 380M553 559Q608 597 679 580" fill="none" stroke="#e0f5e9" stroke-width="8" stroke-linecap="round" opacity=".72"/>
+            <path d="M622 397Q665 372 703 397T775 392M603 461Q661 437 716 462T798 451" fill="none" stroke="#75bcb3" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+            <path d="M644 327Q682 295 723 327Q741 354 711 375Q675 389 644 361Z" fill="#a2c889" stroke="#628c64" stroke-width="4"/>
+            <text x="684" y="426" text-anchor="middle" fill="#326e70" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="2">CENTRAL VACUOLE</text>
+            <text x="684" y="447" text-anchor="middle" fill="#477f7a" font-family="system-ui,sans-serif" font-size="12">the great freshwater lake</text>
+
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M181 289C230 238 285 250 317 292S380 347 431 302S480 249 534 276" stroke="#b88350" stroke-width="27"/>
+              <path d="M181 289C230 238 285 250 317 292S380 347 431 302S480 249 534 276" stroke="#f5d69c" stroke-width="16"/>
+              <path d="M173 481C232 433 263 445 306 484S383 530 424 489S476 432 525 458" stroke="#b88350" stroke-width="27"/>
+              <path d="M173 481C232 433 263 445 306 484S383 530 424 489S476 432 525 458" stroke="#f5d69c" stroke-width="16"/>
+              <path d="M414 178C444 219 436 249 410 271M451 148C480 194 474 222 449 245M479 546C515 521 531 492 528 464" stroke="#fff4d8" stroke-width="6" stroke-dasharray="11 13"/>
+            </g>
+            <text x="248" y="224" fill="#846442" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2">PROTEIN WAY</text>
+            <text x="233" y="526" fill="#846442" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2">MEMBRANE ROAD</text>
+
+            <g filter="url(#map-shadow)" stroke="#72533d" stroke-width="5" stroke-linejoin="round">
+              <path d="M240 410V334L315 282L390 334V410Z" fill="#f4d493"/>
+              <path d="M226 338L315 274L404 338L391 351L315 297L239 351Z" fill="#ad5943"/>
+              <rect x="299" y="363" width="35" height="47" rx="14" fill="#835b43"/>
+              <rect x="254" y="345" width="24" height="27" rx="5" fill="#a7d8d0"/>
+              <rect x="350" y="345" width="24" height="27" rx="5" fill="#a7d8d0"/>
+              <circle cx="315" cy="337" r="13" fill="#f8ebc7"/>
+            </g>
+            <text x="315" y="433" text-anchor="middle" fill="#496341" font-family="system-ui,sans-serif" font-size="13" font-weight="800" letter-spacing="1">NUCLEUS TOWN HALL</text>
+            <circle cx="315" cy="337" r="5" fill="#bc6482"/>
+            <text x="315" y="323" text-anchor="middle" fill="#75445b" font-family="system-ui,sans-serif" font-size="9" font-weight="800">NUCLEOLUS</text>
+
+            <g fill="none" stroke="#628849" stroke-width="4" stroke-linecap="round">
+              <path d="M206 594Q236 538 278 572T344 577Q370 549 399 578"/>
+              <path d="M206 617Q245 570 278 603T341 607Q370 578 399 607"/>
+            </g>
+            <g fill="#4d895b" stroke="#e3edc7" stroke-width="3">
+              <ellipse cx="227" cy="579" rx="23" ry="12" transform="rotate(-27 227 579)"/>
+              <ellipse cx="259" cy="570" rx="22" ry="12" transform="rotate(20 259 570)"/>
+              <ellipse cx="298" cy="586" rx="23" ry="12" transform="rotate(-25 298 586)"/>
+              <ellipse cx="339" cy="577" rx="23" ry="12" transform="rotate(24 339 577)"/>
+              <ellipse cx="379" cy="586" rx="22" ry="12" transform="rotate(-20 379 586)"/>
+            </g>
+            <g fill="#f3d87c">
+              <circle cx="223" cy="578" r="4"/><circle cx="260" cy="570" r="4"/><circle cx="298" cy="585" r="4"/>
+              <circle cx="339" cy="577" r="4"/><circle cx="379" cy="585" r="4"/>
+            </g>
+            <text x="302" y="642" text-anchor="middle" fill="#496341" font-family="system-ui,sans-serif" font-size="13" font-weight="800" letter-spacing="1">CHLOROPLAST GARDENS</text>
+
+            <g transform="translate(390 555)" stroke="#75543e" stroke-width="4" stroke-linejoin="round">
+              <rect x="-28" y="-17" width="56" height="38" rx="18" fill="#e7a05f"/>
+              <path d="M-20-17Q-14-38-2-29Q10-42 22-17" fill="#bd6847"/>
+              <path d="M-18 7Q-8-4 0 7T18 7" fill="none" stroke="#f5d29a" stroke-width="4"/>
+              <circle cx="-19" cy="24" r="5" fill="#856143"/><circle cx="19" cy="24" r="5" fill="#856143"/>
+            </g>
+            <text x="391" y="601" text-anchor="middle" fill="#496341" font-family="system-ui,sans-serif" font-size="11" font-weight="800">POWER STATION</text>
+
+            <g transform="translate(493 574)" stroke="#95643f" stroke-width="4">
+              <path d="M-37 14Q-31 0-19 10T0 8T19 8T37 14" fill="none" stroke="#d57941" stroke-width="12" stroke-linecap="round"/>
+              <path d="M-37 30Q-31 16-19 26T0 24T19 24T37 30" fill="none" stroke="#ecad65" stroke-width="12" stroke-linecap="round"/>
+            </g>
+            <text x="493" y="625" text-anchor="middle" fill="#765238" font-family="system-ui,sans-serif" font-size="11" font-weight="800">GOLGI POST OFFICE</text>
+
+            <g transform="translate(510 260)">
+              <path d="M-48 18Q-43-30-9-33Q16-51 44-27Q62-4 45 26Q25 47-8 39Q-39 40-48 18Z" fill="#ead49c" stroke="#9e7950" stroke-width="5"/>
+              <path d="M-33 10Q-9-12 16 8T40-2" fill="none" stroke="#b88350" stroke-width="5" stroke-linecap="round"/>
+              <g fill="#6c8c58" stroke="#f7edcf" stroke-width="3">
+                <circle cx="-22" cy="-12" r="8"/><circle cx="-4" cy="-25" r="8"/><circle cx="19" cy="-18" r="8"/>
+                <circle cx="28" cy="10" r="8"/><circle cx="2" cy="25" r="8"/><circle cx="-25" cy="17" r="8"/>
+              </g>
+            </g>
+            <text x="510" y="319" text-anchor="middle" fill="#496341" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1">RIBOSOME WORKSHOPS</text>
+            <text x="510" y="336" text-anchor="middle" fill="#637354" font-family="system-ui,sans-serif" font-size="10">little protein makers</text>
+
+            <g transform="translate(742 541)" stroke="#856544" stroke-width="4">
+              <path d="M-29 17Q-36-5-17-12Q-10-31 9-21Q30-19 30 1Q38 21 15 26Q-12 37-29 17Z" fill="#f0d99c"/>
+              <path d="M-18 5Q-4-16 13 8T23 1" fill="none" stroke="#ad8051" stroke-width="4"/>
+            </g>
+            <text x="744" y="584" text-anchor="middle" fill="#66563c" font-family="system-ui,sans-serif" font-size="10" font-weight="800">CRYSTAL QUARRY</text>
+            <path d="M773 565L785 535L797 565Z" fill="#d5edf0" stroke="#6b9b9d" stroke-width="3"/>
+            <path d="M784 558V542M778 551H790" stroke="#fff" stroke-width="3"/>
+
+            <g transform="translate(804 298)">
+              <path d="M0 28C-35 15-37-22-12-35Q8-48 20-30Q43-32 48-9Q58 20 24 31Z" fill="#6a9c5e" stroke="#f0edcf" stroke-width="5"/>
+              <path d="M2 28Q10 1 32-19M10 15L-11-4M19 3L40 7" fill="none" stroke="#e1e9af" stroke-width="4"/>
+            </g>
+            <text x="810" y="344" text-anchor="middle" fill="#496341" font-family="system-ui,sans-serif" font-size="10" font-weight="800">LEAF PARK</text>
+
+            <g fill="#f8f3df" stroke="#799360" stroke-width="2">
+              <circle cx="465" cy="387" r="6"/><circle cx="487" cy="399" r="5"/><circle cx="526" cy="387" r="6"/>
+              <circle cx="458" cy="414" r="5"/><circle cx="500" cy="421" r="6"/><circle cx="533" cy="414" r="5"/>
+              <circle cx="455" cy="448" r="5"/><circle cx="486" cy="461" r="6"/><circle cx="518" cy="447" r="5"/>
+            </g>
+            <text x="492" y="483" text-anchor="middle" fill="#637354" font-family="system-ui,sans-serif" font-size="10" font-weight="800">RIBOSOME MARKET</text>
+
+            <g transform="translate(178 169)">
+              <circle r="34" fill="#fbf8e9" stroke="#9aa576" stroke-width="3"/>
+              <path d="M0-22L8 4L0 0L-8 4Z" fill="#a55240"/>
+              <path d="M0 22L8 0L0 4L-8 0Z" fill="#6c8a58"/>
+              <text y="-42" text-anchor="middle" fill="#536548" font-family="system-ui,sans-serif" font-size="11" font-weight="800">N</text>
+            </g>
+            <g transform="translate(500 680)">
+              <rect x="-100" y="-17" width="200" height="34" rx="17" fill="#fbf8e9" stroke="#71905b" stroke-width="2"/>
+              <text text-anchor="middle" y="5" fill="#496341" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2">CELL WALL · THE OUTER BORDER</text>
+            </g>
+            <g transform="translate(145 750)">
+              <path d="M0 0H110M0-7V7M55-5V5M110-7V7" stroke="#536548" stroke-width="3"/>
+              <text x="55" y="22" text-anchor="middle" fill="#536548" font-family="system-ui,sans-serif" font-size="10" font-weight="700">CELL-SCALE DISTRICTS</text>
+            </g>
+          </svg>
+          <button class="hotspot" style="left:31.5%;top:41%" data-organelle="nucleolus" aria-label="Explore nucleolus" aria-pressed="false">1</button>
+          <button class="hotspot" style="left:31.5%;top:44%" data-organelle="nucleus" aria-label="Explore nucleus" aria-pressed="false">2</button>
+          <button class="hotspot" style="left:41%;top:49%" data-organelle="endoplasmic-reticulum" aria-label="Explore endoplasmic reticulum" aria-pressed="false">3</button>
+          <button class="hotspot" style="left:29%;top:71%" data-organelle="chloroplast" aria-label="Explore chloroplast" aria-pressed="false">4</button>
+          <button class="hotspot" style="left:39%;top:68%" data-organelle="mitochondrion" aria-label="Explore mitochondrion" aria-pressed="false">5</button>
+          <button class="hotspot" style="left:51%;top:34%" data-organelle="ribosomes" aria-label="Explore ribosomes" aria-pressed="false">6</button>
+          <button class="hotspot" style="left:74%;top:64%" data-organelle="raphide-crystal" aria-label="Explore raphide crystal" aria-pressed="false">7</button>
+          <button class="hotspot" style="left:79%;top:66%" data-organelle="druse-crystal" aria-label="Explore druse crystal" aria-pressed="false">8</button>
+          <button class="hotspot" style="left:69%;top:48%" data-organelle="vacuole" aria-label="Explore vacuole" aria-pressed="false">9</button>
+          <button class="hotspot" style="left:84%;top:54%" data-organelle="cell-membrane" aria-label="Explore cell membrane" aria-pressed="false">10</button>
+          <button class="hotspot" style="left:49%;top:69%" data-organelle="golgi-apparatus" aria-label="Explore Golgi apparatus" aria-pressed="false">11</button>
+          <button class="hotspot" style="left:19%;top:82%" data-organelle="cell-wall" aria-label="Explore cell wall" aria-pressed="false">12</button>
+          <button class="hotspot" style="left:45%;top:59%" data-organelle="cytoplasm" aria-label="Explore cytoplasm" aria-pressed="false">13</button>
+        </div>
+        <div class="map-caption">
+          <span>Start at Ribosomes and cross each bridge to reach the next stage.</span>
+          <span class="caption-key"><span class="key-dot" aria-hidden="true"></span> Organelle marker</span>
+        </div>
+      </div>
+
+      <aside class="side-panel" aria-label="Organelle details">
+        <p class="panel-kicker">Cell explorer</p>
+        <article class="detail-card" aria-live="polite" aria-atomic="true">
+          <span class="detail-number" id="detail-number">✳</span>
+          <h2 id="detail-title">Pick a cell part</h2>
+          <p id="detail-description">Select a marker on the illustration or an organelle below to see what it does.</p>
+          <button class="zoom-launch" id="zoom-launch" type="button">Zoom into the ribosomes <span aria-hidden="true">&nbsp;↗</span></button>
+        </article>
+        <div class="list-heading">
+          <h3>Explore organelles</h3>
+          <span>13 parts</span>
+        </div>
+        <div class="organelles" id="organelle-list" aria-label="Choose an organelle">
+          <button class="organelle-button" data-organelle="nucleolus" aria-pressed="false"><span class="list-number">1</span><span class="organelle-name">Nucleolus</span></button>
+          <button class="organelle-button" data-organelle="nucleus" aria-pressed="false"><span class="list-number">2</span><span class="organelle-name">Nucleus</span></button>
+          <button class="organelle-button" data-organelle="endoplasmic-reticulum" aria-pressed="false"><span class="list-number">3</span><span class="organelle-name">Endoplasmic reticulum</span></button>
+          <button class="organelle-button" data-organelle="chloroplast" aria-pressed="false"><span class="list-number">4</span><span class="organelle-name">Chloroplast</span></button>
+          <button class="organelle-button" data-organelle="mitochondrion" aria-pressed="false"><span class="list-number">5</span><span class="organelle-name">Mitochondrion</span></button>
+          <button class="organelle-button" data-organelle="ribosomes" aria-pressed="false"><span class="list-number">6</span><span class="organelle-name">Ribosomes</span></button>
+          <button class="organelle-button" data-organelle="raphide-crystal" aria-pressed="false"><span class="list-number">7</span><span class="organelle-name">Raphide crystal</span></button>
+          <button class="organelle-button" data-organelle="druse-crystal" aria-pressed="false"><span class="list-number">8</span><span class="organelle-name">Druse crystal</span></button>
+          <button class="organelle-button" data-organelle="vacuole" aria-pressed="false"><span class="list-number">9</span><span class="organelle-name">Vacuole</span></button>
+          <button class="organelle-button" data-organelle="cell-membrane" aria-pressed="false"><span class="list-number">10</span><span class="organelle-name">Cell membrane</span></button>
+          <button class="organelle-button" data-organelle="golgi-apparatus" aria-pressed="false"><span class="list-number">11</span><span class="organelle-name">Golgi apparatus</span></button>
+          <button class="organelle-button" data-organelle="cell-wall" aria-pressed="false"><span class="list-number">12</span><span class="organelle-name">Cell wall</span></button>
+          <button class="organelle-button" data-organelle="cytoplasm" aria-pressed="false"><span class="list-number">13</span><span class="organelle-name">Cytoplasm</span></button>
+        </div>
+        <button class="reset-button" id="reset-selection" type="button">Clear selection</button>
+      </aside>
+    </section>
+
+    <p class="source-note">This original illustrated map turns plant-cell landmarks into a village metaphor. The map is a visual analogy, not a literal view of cellular structures.</p>
+  </main>
+
+  <dialog class="zoom-dialog" id="legacy-ribosome-dialog" aria-labelledby="zoom-title">
+    <header class="zoom-header">
+      <div>
+        <p class="panel-kicker">Ribosome zoom · marker 6</p>
+        <h2 id="zoom-title">A tiny village of makers</h2>
+        <p>Follow the ribosome into a make-believe neighborhood, where protein recipes become useful things.</p>
+      </div>
+      <button class="zoom-close" id="zoom-close" type="button" aria-label="Close zoom view">&times;</button>
+    </header>
+    <div class="village-frame">
+      <span class="zoom-badge" id="zoom-badge">Ribosome neighborhood · 1×</span>
+      <svg viewBox="0 0 1200 700" role="img" aria-labelledby="village-title village-description">
+        <title id="village-title">An imagined village inside a ribosome</title>
+        <desc id="village-description">A cheerful illustrated village with cottages, a bakery, a clock tower, gardens, and winding lanes, used as a metaphor for ribosomes making proteins.</desc>
+        <defs>
+          <linearGradient id="village-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#b9e2dd"/>
+            <stop offset="1" stop-color="#f2e7c7"/>
+          </linearGradient>
+          <linearGradient id="village-road" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e6c997"/>
+            <stop offset="1" stop-color="#b88e61"/>
+          </linearGradient>
+          <pattern id="roof-tiles" width="30" height="15" patternUnits="userSpaceOnUse">
+            <path d="M0 14H30M15 0V14" fill="none" stroke="#a95742" stroke-width="2" opacity=".48"/>
+          </pattern>
+        </defs>
+        <g id="village-world">
+          <rect width="1200" height="700" fill="url(#village-sky)"/>
+          <circle cx="1020" cy="112" r="52" fill="#f3d982"/>
+          <path d="M0 340Q120 235 270 320T560 304T860 310T1200 267V700H0Z" fill="#9cc294"/>
+          <path d="M0 425Q180 340 350 403T710 383T1040 399T1200 370V700H0Z" fill="#779e70"/>
+          <path d="M0 560Q160 480 340 535T670 514T930 528T1200 480V700H0Z" fill="#a9bd7a"/>
+          <path d="M535 700Q550 585 510 500Q478 423 520 350Q550 298 530 245L666 245Q632 324 675 394Q730 485 676 560Q640 617 698 700Z" fill="url(#village-road)"/>
+          <path d="M591 700Q611 593 574 499Q544 421 579 350Q605 297 586 245" fill="none" stroke="#f4e3bf" stroke-width="5" stroke-dasharray="17 18" opacity=".9"/>
+          <g fill="#4d7952">
+            <circle cx="120" cy="354" r="35"/><circle cx="164" cy="345" r="28"/><circle cx="1110" cy="334" r="39"/>
+            <circle cx="1067" cy="347" r="27"/><circle cx="315" cy="374" r="25"/><circle cx="915" cy="366" r="30"/>
+          </g>
+          <g fill="#c2d591">
+            <circle cx="115" cy="344" r="23"/><circle cx="159" cy="336" r="19"/><circle cx="1105" cy="324" r="27"/>
+            <circle cx="1065" cy="337" r="18"/><circle cx="315" cy="365" r="17"/><circle cx="913" cy="357" r="20"/>
+          </g>
+
+          <g stroke="#72533d" stroke-width="6" stroke-linejoin="round">
+            <g>
+              <path d="M85 454V345L177 278L270 345V454Z" fill="#f5d69c"/>
+              <path d="M70 350L177 269L284 350L270 365L177 300L85 365Z" fill="#b85d45"/>
+              <path d="M70 350L177 269L284 350L270 365L177 300L85 365Z" fill="url(#roof-tiles)" stroke="none"/>
+              <rect x="151" y="376" width="51" height="78" rx="18" fill="#8d6045"/>
+              <rect x="103" y="360" width="31" height="38" rx="6" fill="#a6d8d1"/>
+              <rect x="218" y="360" width="31" height="38" rx="6" fill="#a6d8d1"/>
+              <path d="M100 403H136M116 360V398M215 403H251M234 360V398" fill="none"/>
+            </g>
+            <g>
+              <path d="M904 450V354L991 293L1077 354V450Z" fill="#efb59a"/>
+              <path d="M888 357L991 283L1094 357L1080 372L991 310L903 372Z" fill="#5c7480"/>
+              <rect x="973" y="378" width="39" height="72" rx="15" fill="#7e5943"/>
+              <rect x="923" y="368" width="27" height="34" rx="5" fill="#c2e1d7"/>
+              <rect x="1031" y="368" width="27" height="34" rx="5" fill="#c2e1d7"/>
+            </g>
+            <g>
+              <path d="M734 420V264H856V420Z" fill="#f1d7a7"/>
+              <path d="M715 270L795 205L875 270Z" fill="#a95e48"/>
+              <path d="M715 270L795 205L875 270Z" fill="url(#roof-tiles)" stroke="none"/>
+              <path d="M764 205V163Q795 130 826 163V205Z" fill="#e7c98f"/>
+              <path d="M758 164L795 128L832 164Z" fill="#8c5947"/>
+              <rect x="786" y="145" width="18" height="35" rx="9" fill="#465c56"/>
+              <circle cx="795" cy="328" r="31" fill="#f8efcf"/>
+              <path d="M795 328V306M795 328L811 337" fill="none"/>
+              <rect x="774" y="365" width="43" height="55" rx="15" fill="#8d6045"/>
+              <rect x="746" y="288" width="22" height="33" rx="5" fill="#a9d8d1"/>
+              <rect x="824" y="288" width="22" height="33" rx="5" fill="#a9d8d1"/>
+            </g>
+          </g>
+
+          <g stroke="#72533d" stroke-width="6" stroke-linejoin="round">
+            <path d="M406 498V390L506 320L606 390V498Z" fill="#e8a56e"/>
+            <path d="M389 395L506 310L623 395L609 411L506 344L403 411Z" fill="#b7553f"/>
+            <path d="M389 395L506 310L623 395L609 411L506 344L403 411Z" fill="url(#roof-tiles)" stroke="none"/>
+            <rect x="470" y="431" width="55" height="67" rx="20" fill="#704b39"/>
+            <rect x="421" y="412" width="31" height="37" rx="6" fill="#b5ded2"/>
+            <rect x="553" y="412" width="31" height="37" rx="6" fill="#b5ded2"/>
+            <path d="M421 449H452M436 412V445M553 449H584M568 412V445" fill="none"/>
+          </g>
+          <path d="M470 395Q506 357 542 395Z" fill="#fff1d2" stroke="#72533d" stroke-width="5"/>
+          <rect x="480" y="385" width="52" height="10" rx="5" fill="#8c5947"/>
+          <text x="506" y="382" fill="#fff8e9" font-size="12" font-weight="800" text-anchor="middle" font-family="system-ui, sans-serif">BAKERY</text>
+
+          <g fill="#f2cb72" stroke="#648653" stroke-width="4">
+            <path d="M281 500h42v50h-42z"/><path d="M337 500h42v50h-42z"/>
+            <path d="M846 478h40v52h-40z"/><path d="M894 478h40v52h-40z"/>
+          </g>
+          <g fill="#6e955c">
+            <circle cx="295" cy="488" r="13"/><circle cx="310" cy="481" r="13"/><circle cx="351" cy="486" r="14"/>
+            <circle cx="365" cy="481" r="13"/><circle cx="857" cy="464" r="13"/><circle cx="875" cy="459" r="14"/>
+            <circle cx="905" cy="465" r="13"/><circle cx="922" cy="460" r="13"/>
+          </g>
+          <g fill="#d77e6a">
+            <circle cx="296" cy="514" r="5"/><circle cx="308" cy="530" r="5"/><circle cx="352" cy="519" r="5"/>
+            <circle cx="861" cy="500" r="5"/><circle cx="875" cy="516" r="5"/><circle cx="911" cy="503" r="5"/>
+          </g>
+
+          <g stroke="#79593e" stroke-width="5" stroke-linecap="round">
+            <path d="M315 603V546M315 566L300 554M315 576L330 563"/>
+            <path d="M908 603V543M908 563L892 551M908 576L925 559"/>
+            <path d="M369 606V551M369 571L355 559M369 580L383 566"/>
+            <path d="M850 606V551M850 571L836 559M850 580L864 566"/>
+          </g>
+          <g fill="#f3d875">
+            <circle cx="297" cy="552" r="7"/><circle cx="331" cy="561" r="7"/><circle cx="351" cy="557" r="7"/>
+            <circle cx="385" cy="564" r="7"/><circle cx="834" cy="557" r="7"/><circle cx="866" cy="564" r="7"/>
+            <circle cx="890" cy="549" r="7"/><circle cx="926" cy="557" r="7"/>
+          </g>
+          <g fill="#537b59">
+            <circle cx="675" cy="480" r="20"/><circle cx="708" cy="471" r="18"/><circle cx="687" cy="451" r="17"/>
+            <circle cx="257" cy="529" r="18"/><circle cx="237" cy="516" r="15"/><circle cx="1062" cy="490" r="20"/>
+          </g>
+          <g fill="#fff5da" stroke="#73563f" stroke-width="4">
+            <circle cx="658" cy="523" r="10"/><circle cx="721" cy="519" r="10"/><circle cx="699" cy="549" r="10"/>
+            <circle cx="654" cy="523" r="3" fill="#667d5a"/><circle cx="717" cy="519" r="3" fill="#667d5a"/><circle cx="695" cy="549" r="3" fill="#667d5a"/>
+          </g>
+          <g fill="#fff5da" font-family="system-ui, sans-serif" font-weight="700" text-anchor="middle">
+            <rect x="745" y="568" width="145" height="37" rx="18" fill="#fbfcf8" opacity=".93"/>
+            <text x="817" y="592" fill="#315c40" font-size="14">TOWN SQUARE</text>
+          </g>
+          <path d="M0 641Q180 618 360 640T730 634T1200 625V700H0Z" fill="#719665"/>
+        </g>
+      </svg>
+    </div>
+    <div class="zoom-controls">
+      <label for="zoom-level">Zoom level</label>
+      <input class="zoom-range" id="zoom-level" type="range" min="0" max="3" step="1" value="0" aria-valuetext="1 times">
+      <output class="zoom-readout" id="zoom-readout" for="zoom-level">1×</output>
+    </div>
+    <div class="zoom-stops" aria-hidden="true"><span>1×</span><span>10×</span><span>100×</span><span>1,000×</span></div>
+    <p class="zoom-footnote">At 1,000×, the illustration zooms into the heart of the village. This is a playful local-village metaphor for ribosomes assembling proteins—not a literal view of ribosome structure.</p>
+  </dialog>
+
+  <dialog class="game-dialog" id="ribosome-dialog" aria-label="Third-person landscape exploration">
+    <canvas class="game-canvas" id="game-canvas" tabindex="0" aria-label="Third-person landscape. Use WASD or arrow keys to move and Q or E to turn."></canvas>
+    <div class="game-hud">
+      <div class="game-topline">
+        <div class="game-title">
+          <span class="game-location" id="game-location">Ribosome Outlands</span>
+          <span id="game-subtitle">Follow the trail through a tiny world</span>
+          <span id="game-stats" aria-live="polite">Stage 1/6 · HP 40/40 · Tries 3/3 · Wave 1/2 · 0/3</span>
+          <div class="health-meter" id="game-health-meter" role="meter" aria-label="Player health" aria-valuemin="0" aria-valuemax="40" aria-valuenow="40" aria-valuetext="40 out of 40">
+            <div class="health-meter-fill" id="game-health-fill"></div>
+          </div>
+          <div class="health-meter armor-meter" id="game-armor-meter" role="meter" aria-label="Player armor" aria-valuemin="0" aria-valuemax="20" aria-valuenow="20" aria-valuetext="20 out of 20">
+            <div class="health-meter-fill" id="game-armor-fill"></div>
+          </div>
+        </div>
+        <div class="game-actions">
+          <button class="game-exit" id="game-pause-toggle" type="button" aria-label="Pause game">Pause</button>
+          <button class="game-exit" id="game-exit" type="button">Back to cell</button>
+        </div>
+      </div>
+      <canvas class="game-minimap" id="game-minimap" width="180" height="230" role="img" aria-label="Stage map"></canvas>
+      <div class="game-tools" aria-label="Limited-use tools and weapons">
+        <button id="tool-speed" type="button"><span>Speed boost · Shift</span><strong id="speed-count">3</strong></button>
+        <button id="tool-shield" type="button"><span>Shield · F</span><strong id="shield-count">2</strong></button>
+        <button id="tool-armor-refill" type="button"><span>Armor refill · 4</span><strong id="armor-refill-count">2</strong></button>
+        <button id="tool-health-refill" type="button"><span>Health refill · 5</span><strong id="health-refill-count">2</strong></button>
+        <button class="weapon-option" type="button" data-weapon="blaster" aria-pressed="true"><span>Blaster · 1</span><strong data-ammo="blaster">80</strong></button>
+        <button class="weapon-option" type="button" data-weapon="rapid" aria-pressed="false"><span>Rapid · 2</span><strong data-ammo="rapid">90</strong></button>
+        <button class="weapon-option" type="button" data-weapon="pulse" aria-pressed="false"><span>Pulse · 3</span><strong data-ammo="pulse">36</strong></button>
+      </div>
+      <div class="game-bottomline">
+        <div class="game-hint">Move: <strong>W A S D</strong> or arrows · Turn: <strong>Q / E</strong><br>Shoot: <strong>Space</strong> or click · Hide: <strong>C</strong><br>Boost: <strong>Shift</strong> · Shield: <strong>F</strong> · Refills: <strong>4 / 5</strong> · Guns: <strong>1-3</strong></div>
+        <div class="game-pad" aria-label="Touch movement controls">
+          <button type="button" data-move="forward" aria-label="Move forward">↑</button>
+          <button type="button" data-move="left" aria-label="Move left">←</button>
+          <button type="button" data-move="back" aria-label="Move backward">↓</button>
+          <button type="button" data-move="right" aria-label="Move right">→</button>
+          <button type="button" id="game-hide" data-action="hide" aria-label="Hide behind nearby cover">HIDE</button>
+          <button type="button" id="game-fire" data-action="fire" aria-label="Shoot virus">FIRE</button>
+        </div>
+      </div>
+    </div>
+    <section class="game-pause" id="game-pause" aria-live="assertive" hidden>
+      <h2>Paused</h2>
+      <button id="game-resume" type="button">Resume</button>
+    </section>
+    <section class="game-result" id="game-result" aria-live="assertive" hidden>
+      <h2 id="game-result-title"></h2>
+      <button id="game-restart" type="button">Try again</button>
+    </section>
+  </dialog>
+
+  <script>
+    const organelles = {
+      "nucleolus": {
+        name: "Nucleolus",
+        description: "A dense region inside the nucleus where ribosomal RNA is made and ribosome subunits begin to assemble."
+      },
+      "nucleus": {
+        name: "Nucleus",
+        description: "Houses most of the cell's DNA and helps coordinate activities such as growth, metabolism, and reproduction."
+      },
+      "endoplasmic-reticulum": {
+        name: "Endoplasmic reticulum",
+        description: "A network of membranes. Rough regions help make and process proteins; smooth regions make lipids and support other cell processes."
+      },
+      "chloroplast": {
+        name: "Chloroplast",
+        description: "Captures light energy for photosynthesis, helping the plant make sugars from water and carbon dioxide."
+      },
+      "mitochondrion": {
+        name: "Mitochondrion",
+        description: "Releases usable energy from sugars through cellular respiration, supplying energy for many cell activities."
+      },
+      "ribosomes": {
+        name: "Ribosomes",
+        description: "Tiny structures that assemble proteins by following instructions carried by messenger RNA."
+      },
+      "raphide-crystal": {
+        name: "Raphide crystal",
+        description: "A needle-shaped calcium oxalate crystal. In some plants, these crystals help deter herbivores and store excess minerals."
+      },
+      "druse-crystal": {
+        name: "Druse crystal",
+        description: "A clustered calcium oxalate crystal found in some plant cells, where it can help manage excess calcium and discourage grazing."
+      },
+      "vacuole": {
+        name: "Vacuole",
+        description: "The large central vacuole stores water and dissolved substances. Its pressure against the cell wall helps keep the plant firm."
+      },
+      "cell-membrane": {
+        name: "Cell membrane",
+        description: "A selectively permeable boundary just inside the cell wall that regulates what enters and leaves the cell."
+      },
+      "golgi-apparatus": {
+        name: "Golgi apparatus",
+        description: "Modifies, sorts, and packages proteins and other molecules so they can be delivered where they are needed."
+      },
+      "cell-wall": {
+        name: "Cell wall",
+        description: "A strong outer layer, made mainly of cellulose, that supports and protects the plant cell while helping it keep its shape."
+      },
+      "cytoplasm": {
+        name: "Cytoplasm",
+        description: "The gel-like material inside the cell membrane where organelles are suspended and many chemical reactions take place."
+      }
+    };
+
+    const gameDialog = document.querySelector("#ribosome-dialog");
+    const gameCanvas = document.querySelector("#game-canvas");
+    const gameContext = gameCanvas.getContext("2d");
+    const gameMinimap = document.querySelector("#game-minimap");
+    const minimapContext = gameMinimap.getContext("2d");
+    const homeScreen = document.querySelector("#home-screen");
+    const homeMessage = document.querySelector("#home-message");
+    const homePlayButton = document.querySelector("#home-play");
+    const homeRestartButton = document.querySelector("#home-restart");
+    const ribosomeEntry = document.querySelector("#ribosome-entry");
+    const chloroplastEntry = document.querySelector("#chloroplast-entry");
+    const golgiEntry = document.querySelector("#golgi-entry");
+    const cellWallEntry = document.querySelector("#cell-wall-entry");
+    const crystalsEntry = document.querySelector("#crystals-entry");
+    const mitochondrionEntry = document.querySelector("#mitochondrion-entry");
+    const mapFrame = document.querySelector(".map-frame");
+    const cellMapSvg = document.querySelector(".cell-map-3d");
+    const gameLocation = document.querySelector("#game-location");
+    const gameSubtitle = document.querySelector("#game-subtitle");
+    const gameStats = document.querySelector("#game-stats");
+    const gameHealthMeter = document.querySelector("#game-health-meter");
+    const gameHealthFill = document.querySelector("#game-health-fill");
+    const gameArmorMeter = document.querySelector("#game-armor-meter");
+    const gameArmorFill = document.querySelector("#game-armor-fill");
+    const gameResult = document.querySelector("#game-result");
+    const gameResultTitle = document.querySelector("#game-result-title");
+    const gamePausePanel = document.querySelector("#game-pause");
+    const gamePauseToggle = document.querySelector("#game-pause-toggle");
+    const gameResumeButton = document.querySelector("#game-resume");
+    const gameFireButton = document.querySelector("#game-fire");
+    const gameHideButton = document.querySelector("#game-hide");
+    const speedButton = document.querySelector("#tool-speed");
+    const shieldButton = document.querySelector("#tool-shield");
+    const armorRefillButton = document.querySelector("#tool-armor-refill");
+    const healthRefillButton = document.querySelector("#tool-health-refill");
+    const weaponButtons = [...document.querySelectorAll(".weapon-option")];
+    const pressedKeys = new Set();
+    const pressedTouches = new Set();
+    const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
+    let uiAudioContext = null;
+    const playerMaxHealth = 40;
+    const playerMaxArmor = 20;
+    const virusWaveTwoHealth = 20;
+    const maxStageTries = 3;
+    const maxRefillCharges = 2;
+    const gameState = {
+      x: 0, z: 0, yaw: 0, pitch: 0, walking: 0, lastTime: 0, frame: 0, location: "forest", stageIndex: 0,
+      stageCleared: false, bridgeHint: "", health: playerMaxHealth, armor: playerMaxArmor, armorRefills: maxRefillCharges, healthRefills: maxRefillCharges,
+      defeated: 0, wave: 1, enemies: [], playerShots: [], enemyShots: [],
+      ammo: { blaster: 80, rapid: 90, pulse: 36 }, weapon: "blaster",
+      reloadUntil: { blaster: 0, rapid: 0, pulse: 0 },
+      boostCharges: 3, speedUntil: 0, shieldCharges: 2, shieldUntil: 0,
+      hidden: false, coverSpot: null, lastPlayerShot: 0, gameOver: false, paused: false, hitUntil: 0
+    };
+    const weaponStats = {
+      blaster: { damage: 5, cooldown: .2, projectileSpeed: 48, magazineSize: 80 },
+      rapid: { damage: 3, cooldown: .09, projectileSpeed: 58, magazineSize: 90 },
+      pulse: { damage: 10, cooldown: .45, projectileSpeed: 38, magazineSize: 36 }
+    };
+    const stageSequence = [
+      { id: "forest", title: "Ribosome Outlands", subtitle: "Stage 1 · Cross the bridge to the Ice Lands" },
+      { id: "ice", title: "Chloroplast Ice Lands", subtitle: "Stage 2 · Cross the bridge to the Golgi Desert" },
+      { id: "desert", title: "Golgi Desert", subtitle: "Stage 3 · Cross the bridge to the Cell Wall Maze" },
+      { id: "wall", title: "Cell Wall Maze", subtitle: "Stage 4 · Find the maze exit and cross the bridge" },
+      { id: "crystals", title: "Floating Crystal Fields", subtitle: "Stage 5 · Cross the bridge to the Mitochondrion" },
+      { id: "mitochondrion", title: "Mitochondrion · Finish", subtitle: "Final stage · Reach the energy core to complete the journey" }
+    ];
+    const progressStorageKey = "attack-of-the-viruses-progress";
+
+    function loadSavedProgress() {
+      try {
+        const saved = JSON.parse(window.localStorage.getItem(progressStorageKey) || "null");
+        if (saved === null) return { checkpointStageIndex: 0, triesRemaining: maxStageTries, resumePosition: null };
+        if (Number.isInteger(saved.checkpointStageIndex)
+          && saved.checkpointStageIndex >= 0
+          && saved.checkpointStageIndex < stageSequence.length
+          && Number.isInteger(saved.triesRemaining)
+          && saved.triesRemaining >= 0
+          && saved.triesRemaining <= maxStageTries) {
+          const position = saved.resumePosition;
+          const hasValidPosition = position === undefined || position === null
+            || (Number.isInteger(position.stageIndex)
+              && position.stageIndex === saved.checkpointStageIndex
+              && Number.isFinite(position.x)
+              && Number.isFinite(position.z)
+              && Number.isFinite(position.yaw));
+          if (hasValidPosition) return { ...saved, resumePosition: position || null };
+        }
+        console.error("The saved game checkpoint is invalid. Starting a new journey.");
+      } catch (error) {
+        console.error("Could not read the saved game checkpoint. Starting a new journey.", error);
+      }
+      return { checkpointStageIndex: 0, triesRemaining: maxStageTries, resumePosition: null };
+    }
+
+    let { checkpointStageIndex, triesRemaining, resumePosition } = loadSavedProgress();
+
+    function saveProgress() {
+      try {
+        window.localStorage.setItem(progressStorageKey, JSON.stringify({ checkpointStageIndex, triesRemaining, resumePosition }));
+        return true;
+      } catch (error) {
+        console.error("Could not save the game checkpoint.", error);
+        return false;
+      }
+    }
+
+    function updateHomeStatus() {
+      homePlayButton.disabled = triesRemaining === 0;
+      homePlayButton.textContent = triesRemaining === 0
+        ? "No tries left"
+        : checkpointStageIndex > 0
+          ? "Continue"
+          : "Play";
+      homeMessage.textContent = checkpointStageIndex > 0
+        ? `${resumePosition ? "Defeat position saved" : "Checkpoint saved"}: ${stageSequence[checkpointStageIndex].title}. ${triesRemaining} ${triesRemaining === 1 ? "try" : "tries"} remaining.`
+        : "Six wild cell worlds. One tiny hero. Three tries per stage.";
+    }
+
+    updateHomeStatus();
+
+    const mazeTileSize = 3.5;
+    const mazeLayout = [
+      "####.####",
+      "####.####",
+      "#.......#",
+      "#.#####.#",
+      "#.#####.#",
+      "#.......#",
+      "####.####",
+      "####.####",
+      "#.......#",
+      "####.####",
+      "####.####"
+    ];
+    const virusSprite = new Image();
+    virusSprite.src = "https://th.bing.com/th/id/OIP.UF141MfalmLlVsUDxyO5tgHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3";
+    virusSprite.addEventListener("error", () => console.error("Could not load the requested virus enemy image."));
+    let canvasWidth = 0;
+    let canvasHeight = 0;
+    let pixelRatio = 1;
+    let pointerX = null;
+    let activeEntry = ribosomeEntry;
+
+    if (!gameContext) throw new Error("The browser could not create the forest scene canvas.");
+    if (!minimapContext) throw new Error("The browser could not create the stage map canvas.");
+
+    function playButtonSound() {
+      if (!AudioContextConstructor) return;
+      if (!uiAudioContext) uiAudioContext = new AudioContextConstructor();
+      if (uiAudioContext.state === "suspended") {
+        uiAudioContext.resume().catch((error) => console.error("Could not resume button sound.", error));
+      }
+      const now = uiAudioContext.currentTime;
+      const oscillator = uiAudioContext.createOscillator();
+      const volume = uiAudioContext.createGain();
+      oscillator.type = "triangle";
+      oscillator.frequency.setValueAtTime(620, now);
+      oscillator.frequency.exponentialRampToValueAtTime(390, now + .055);
+      volume.gain.setValueAtTime(.035, now);
+      volume.gain.exponentialRampToValueAtTime(.001, now + .06);
+      oscillator.connect(volume);
+      volume.connect(uiAudioContext.destination);
+      oscillator.start(now);
+      oscillator.stop(now + .06);
+    }
+
+    document.addEventListener("click", (event) => {
+      const button = event.target instanceof Element ? event.target.closest("button") : null;
+      if (button && !button.disabled) playButtonSound();
+    }, true);
+
+    function positionRibosomeEntry() {
+      const matrix = cellMapSvg.getScreenCTM();
+      if (!matrix) return;
+      const frame = mapFrame.getBoundingClientRect();
+      const entries = [
+        { button: ribosomeEntry, point: new DOMPoint(645, 365).matrixTransform(matrix) },
+        { button: chloroplastEntry, point: new DOMPoint(536, 500).matrixTransform(matrix) },
+        { button: golgiEntry, point: new DOMPoint(685, 549).matrixTransform(matrix) },
+        { button: cellWallEntry, point: new DOMPoint(622, 767).matrixTransform(matrix) },
+        { button: crystalsEntry, point: new DOMPoint(926, 590).matrixTransform(matrix) },
+        { button: mitochondrionEntry, point: new DOMPoint(250, 532).matrixTransform(matrix) }
+      ];
+      entries.forEach(({ button, point }) => {
+        button.style.left = `${point.x - frame.left}px`;
+        button.style.top = `${point.y - frame.top}px`;
+      });
+    }
+
+    positionRibosomeEntry();
+
+    function resizeGameCanvas() {
+      const bounds = gameCanvas.getBoundingClientRect();
+      pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+      canvasWidth = bounds.width;
+      canvasHeight = bounds.height;
+      gameCanvas.width = Math.round(canvasWidth * pixelRatio);
+      gameCanvas.height = Math.round(canvasHeight * pixelRatio);
+      gameContext.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+    }
+
+    function drawGameMinimap() {
+      const ctx = minimapContext;
+      const width = gameMinimap.width;
+      const height = gameMinimap.height;
+      const map = { left: 10, top: 34, width: 160, height: 184 };
+      const gateZ = gameState.location === "mitochondrion" ? 22 : getStageGateZ();
+      const minZ = -4;
+      const maxZ = gateZ + 7;
+      const minX = gameState.location === "wall" ? -18 : -28;
+      const maxX = -minX;
+      const mapX = (x) => map.left + ((x - minX) / (maxX - minX)) * map.width;
+      const mapY = (z) => map.top + ((maxZ - z) / (maxZ - minZ)) * map.height;
+      const palettes = {
+        forest: ["#d9e3be", "#8eac6f", "#c5cf8c", "#e7d39b"],
+        ice: ["#d0e7e8", "#8bc2cd", "#a9d8db", "#c8d6ed"],
+        desert: ["#eddbad", "#c48e55", "#d9b66d", "#e8c98c"],
+        wall: ["#d7d2b4", "#9d9878", "#c5b88e", "#aaa78a"],
+        crystals: ["#e1d7ec", "#998bc0", "#b9a2d4", "#b7d5d3"],
+        mitochondrion: ["#ead4c1", "#bd795e", "#d8a16b", "#d4c386"]
+      };
+      const [groundColor, districtColor, secondDistrictColor, thirdDistrictColor] = palettes[gameState.location];
+      ctx.clearRect(0, 0, width, height);
+      ctx.fillStyle = "rgba(12, 31, 22, .82)";
+      ctx.beginPath();
+      ctx.roundRect(1, 1, width - 2, height - 2, 15);
+      ctx.fill();
+      ctx.strokeStyle = "rgba(255,255,255,.55)";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      ctx.fillStyle = "#fff";
+      ctx.font = "800 10px system-ui, sans-serif";
+      ctx.textAlign = "left";
+      ctx.fillText(`MAP  ·  STAGE ${gameState.stageIndex + 1}/6`, 12, 21);
+      ctx.textAlign = "right";
+      ctx.fillStyle = "#d9edaa";
+      ctx.fillText("N ▲", width - 11, 21);
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(map.left, map.top, map.width, map.height, 8);
+      ctx.clip();
+      ctx.fillStyle = groundColor;
+      ctx.fillRect(map.left, map.top, map.width, map.height);
+
+      ctx.globalAlpha = .68;
+      ctx.fillStyle = districtColor;
+      ctx.beginPath();
+      ctx.ellipse(map.left + 28, map.top + 34, 39, 31, -.28, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = secondDistrictColor;
+      ctx.beginPath();
+      ctx.ellipse(map.left + 131, map.top + 99, 34, 49, .32, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = thirdDistrictColor;
+      ctx.beginPath();
+      ctx.ellipse(map.left + 43, map.top + 157, 41, 28, .18, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.globalAlpha = 1;
+
+      ctx.strokeStyle = "rgba(54, 76, 57, .15)";
+      ctx.lineWidth = 1;
+      for (let x = map.left + 20; x < map.left + map.width; x += 24) {
+        ctx.beginPath();
+        ctx.moveTo(x, map.top);
+        ctx.lineTo(x, map.top + map.height);
+        ctx.stroke();
+      }
+      for (let y = map.top + 20; y < map.top + map.height; y += 24) {
+        ctx.beginPath();
+        ctx.moveTo(map.left, y);
+        ctx.lineTo(map.left + map.width, y);
+        ctx.stroke();
+      }
+
+      if (gameState.location === "wall") {
+        mazeLayout.forEach((row, rowIndex) => {
+          [...row].forEach((tile, column) => {
+            if (tile !== "#") return;
+            const worldX = (column - 4.5) * mazeTileSize;
+            const worldZ = rowIndex * mazeTileSize;
+            const x = mapX(worldX - mazeTileSize / 2);
+            const y = mapY(worldZ + mazeTileSize / 2);
+            ctx.fillStyle = "#777456";
+            ctx.fillRect(x, y, mazeTileSize / (maxX - minX) * map.width + .5, mazeTileSize / (maxZ - minZ) * map.height + .5);
+          });
+        });
+      } else {
+        const trail = [[0, -1], [1.5, gateZ * .22], [-1.4, gateZ * .48], [1.2, gateZ * .72], [0, gateZ]];
+        ctx.beginPath();
+        trail.forEach(([x, z], index) => {
+          if (index === 0) ctx.moveTo(mapX(x), mapY(z));
+          else ctx.lineTo(mapX(x), mapY(z));
+        });
+        ctx.strokeStyle = "rgba(91, 67, 45, .68)";
+        ctx.lineWidth = 10;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.stroke();
+        ctx.strokeStyle = "#f4e3b2";
+        ctx.lineWidth = 5;
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = "#d94652";
+      gameState.enemies.forEach((enemy) => {
+        if (enemy.health <= 0) return;
+        ctx.beginPath();
+        ctx.arc(mapX(enemy.x), mapY(enemy.z), 3.2, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = "#fff4df";
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      });
+
+      const goalX = mapX(0);
+      const goalY = mapY(gateZ);
+      ctx.fillStyle = gameState.stageCleared ? "#8bd77e" : "#ffd66e";
+      ctx.beginPath();
+      ctx.arc(goalX, goalY, 5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = "#fff8d8";
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      const playerX = mapX(gameState.x);
+      const playerY = mapY(gameState.z);
+      ctx.save();
+      ctx.translate(playerX, playerY);
+      ctx.rotate(gameState.yaw);
+      ctx.fillStyle = "#f8fff0";
+      ctx.strokeStyle = "#235834";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, -8);
+      ctx.lineTo(-5.5, 5);
+      ctx.lineTo(5.5, 5);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+      ctx.restore();
+      gameMinimap.setAttribute("aria-label", `Map of ${stageSequence[gameState.stageIndex].title}. Player location and remaining viruses are shown.`);
+    }
+
+    function projectPoint(x, z, y, camera) {
+      const dx = x - camera.x;
+      const dz = z - camera.z;
+      const depth = dx * camera.sin + dz * camera.cos;
+      if (depth < 1) return null;
+      const scale = camera.focal / depth;
+      const side = dx * camera.cos - dz * camera.sin;
+      return {
+        x: canvasWidth / 2 + side * scale,
+        y: camera.horizon + (camera.eye - y) * scale - gameState.pitch * scale,
+        scale,
+        depth
+      };
+    }
+
+    function seededValue(seed) {
+      const value = Math.sin(seed * 127.1 + 311.7) * 43758.5453;
+      return value - Math.floor(value);
+    }
+
+    function polygon(points, fill, stroke, lineWidth) {
+      gameContext.beginPath();
+      points.forEach((point, index) => {
+        if (index === 0) gameContext.moveTo(point.x, point.y);
+        else gameContext.lineTo(point.x, point.y);
+      });
+      gameContext.closePath();
+      gameContext.fillStyle = fill;
+      gameContext.fill();
+      if (stroke) {
+        gameContext.strokeStyle = stroke;
+        gameContext.lineWidth = lineWidth || 1;
+        gameContext.stroke();
+      }
+    }
+
+    function projectedPolygon(vertices, camera, fill, stroke) {
+      const points = vertices.map(([x, z, y]) => projectPoint(x, z, y || 0, camera));
+      if (points.every(Boolean)) polygon(points, fill, stroke);
+    }
+
+    function drawPine(tree, camera) {
+      const base = projectPoint(tree.x, tree.z, 0, camera);
+      const top = projectPoint(tree.x, tree.z, tree.height, camera);
+      if (!base || !top || base.x < -canvasWidth || base.x > canvasWidth * 2) return;
+
+      const scale = base.scale;
+      const trunkWidth = Math.max(1.5, scale * .24);
+      gameContext.fillStyle = tree.trunk;
+      gameContext.beginPath();
+      gameContext.moveTo(base.x - trunkWidth, base.y);
+      gameContext.lineTo(top.x, top.y + scale * 1.7);
+      gameContext.lineTo(top.x + trunkWidth, base.y);
+      gameContext.fill();
+
+      const crownWidth = Math.max(5, scale * tree.width);
+      const crownHeight = crownWidth * 1.18;
+      const colors = tree.colors;
+      for (let layer = 0; layer < 3; layer += 1) {
+        const layerY = top.y + crownHeight * (layer * .24);
+        const halfWidth = crownWidth * (1 - layer * .2);
+        gameContext.beginPath();
+        gameContext.moveTo(top.x, layerY - crownHeight * .42);
+        gameContext.lineTo(top.x + halfWidth, layerY + crownHeight * .5);
+        gameContext.quadraticCurveTo(top.x, layerY + crownHeight * .36, top.x - halfWidth, layerY + crownHeight * .5);
+        gameContext.closePath();
+        gameContext.fillStyle = colors[layer];
+        gameContext.fill();
+      }
+      gameContext.fillStyle = "rgba(244, 224, 152, .52)";
+      gameContext.beginPath();
+      gameContext.arc(top.x - crownWidth * .12, top.y + crownHeight * .12, Math.max(1, crownWidth * .055), 0, Math.PI * 2);
+      gameContext.fill();
+    }
+
+    function drawCharacter(moving, time) {
+      const ctx = gameContext;
+      const unit = Math.min(canvasHeight / 650, canvasWidth / 900, 1.35);
+      const centerX = canvasWidth * .5;
+      const footY = canvasHeight * .91;
+      const stride = moving ? Math.sin(time * 10) : 0;
+      const armSwing = moving ? Math.sin(time * 10 + Math.PI) : 0;
+      const bodyHeight = 105 * unit;
+
+      ctx.save();
+      ctx.globalAlpha = gameState.hidden ? .42 : 1;
+      ctx.translate(centerX, footY);
+      ctx.scale(unit, unit);
+      ctx.fillStyle = "rgba(24, 48, 34, .27)";
+      ctx.beginPath();
+      ctx.ellipse(0, 3, 43, 12, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.strokeStyle = "#26383a";
+      ctx.lineWidth = 17;
+      ctx.beginPath();
+      ctx.moveTo(-12, -42);
+      ctx.lineTo(-16 + stride * 8, -8);
+      ctx.lineTo(-20 + stride * 13, -2);
+      ctx.moveTo(12, -42);
+      ctx.lineTo(16 - stride * 8, -8);
+      ctx.lineTo(20 - stride * 13, -2);
+      ctx.stroke();
+      ctx.fillStyle = "#d2b58b";
+      ctx.beginPath();
+      ctx.ellipse(-20 + stride * 13, -1, 13, 5, -.08, 0, Math.PI * 2);
+      ctx.ellipse(20 - stride * 13, -1, 13, 5, .08, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#283d43";
+      ctx.beginPath();
+      ctx.moveTo(-22, -bodyHeight * .43);
+      ctx.lineTo(-18 + stride * 5, -46);
+      ctx.lineTo(0, -42);
+      ctx.lineTo(18 - stride * 5, -46);
+      ctx.lineTo(22, -bodyHeight * .43);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = "#d6a77c";
+      ctx.lineWidth = 9;
+      ctx.beginPath();
+      ctx.moveTo(-24, -bodyHeight * .85);
+      ctx.lineTo(-35 + armSwing * 9, -bodyHeight * .49);
+      ctx.moveTo(24, -bodyHeight * .85);
+      ctx.lineTo(35 - armSwing * 9, -bodyHeight * .49);
+      ctx.stroke();
+      ctx.fillStyle = "#c99870";
+      ctx.beginPath();
+      ctx.arc(-35 + armSwing * 9, -bodyHeight * .47, 5, 0, Math.PI * 2);
+      ctx.arc(35 - armSwing * 9, -bodyHeight * .47, 5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.save();
+      ctx.translate(37 - armSwing * 9, -bodyHeight * .53);
+      const gunLength = gameState.weapon === "pulse" ? 29 : gameState.weapon === "rapid" ? 27 : 23;
+      ctx.fillStyle = "#344044";
+      ctx.fillRect(0, -5, gunLength, 7);
+      ctx.fillRect(4, 1, 8, 8);
+      ctx.fillStyle = "#a9b5ad";
+      ctx.fillRect(gunLength - 4, -4, 6, 3);
+      ctx.restore();
+
+      const jacket = ctx.createLinearGradient(-24, -bodyHeight, 24, -bodyHeight * .4);
+      jacket.addColorStop(0, gameState.location === "ice" ? "#77c9d8" : "#db8959");
+      jacket.addColorStop(1, gameState.location === "ice" ? "#2e718c" : "#a94e3d");
+      ctx.fillStyle = jacket;
+      ctx.beginPath();
+      ctx.moveTo(-14, -bodyHeight);
+      ctx.lineTo(-25, -bodyHeight * .86);
+      ctx.lineTo(-23, -bodyHeight * .48);
+      ctx.quadraticCurveTo(0, -bodyHeight * .38, 23, -bodyHeight * .48);
+      ctx.lineTo(25, -bodyHeight * .86);
+      ctx.lineTo(14, -bodyHeight);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = "#415b48";
+      ctx.beginPath();
+      ctx.roundRect(-18, -bodyHeight * .94, 36, 44 * unit, 10);
+      ctx.fill();
+      ctx.fillStyle = "#d6a77c";
+      ctx.fillRect(-6, -bodyHeight - 14 * unit, 12, 17 * unit);
+      ctx.fillStyle = "#c99870";
+      ctx.beginPath();
+      ctx.ellipse(0, -bodyHeight - 27 * unit, 14 * unit, 17 * unit, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#3e342e";
+      ctx.beginPath();
+      ctx.ellipse(0, -bodyHeight - 33 * unit, 15 * unit, 12 * unit, 0, Math.PI, Math.PI * 2);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(0, -bodyHeight - 37 * unit, 10 * unit, 5 * unit, 0, Math.PI, Math.PI * 2);
+      ctx.fill();
+      if (gameState.shieldUntil > time) {
+        ctx.strokeStyle = "rgba(130, 228, 255, .8)";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.ellipse(0, -bodyHeight * .58, 38, bodyHeight * .58, 0, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function createVirusWave(now, wave) {
+      const positions = wave === 1
+        ? [
+            { baseX: -4, baseZ: 22, phase: 1.1 },
+            { baseX: 0, baseZ: 31, phase: 2.7 },
+            { baseX: 4, baseZ: 25, phase: 4.2 }
+          ]
+        : Array.from({ length: 8 }, (_, index) => {
+            const angle = index * Math.PI / 4;
+            return {
+              baseX: gameState.x + Math.sin(angle) * 24,
+              baseZ: gameState.z + Math.cos(angle) * 24,
+              phase: index * .7
+            };
+          });
+      return positions.map((enemy, index) => ({
+        ...enemy,
+        x: enemy.baseX,
+        z: enemy.baseZ,
+        health: wave === 1 ? 2 : virusWaveTwoHealth,
+        maxHealth: wave === 1 ? 2 : virusWaveTwoHealth,
+        nextShot: now + 1.2 + index * (wave === 1 ? .85 : .3)
+      }));
+    }
+
+    function updateGameStats() {
+      const now = performance.now() / 1000;
+      Object.entries(weaponStats).forEach(([name, weapon]) => {
+        if (gameState.reloadUntil[name] > 0 && now >= gameState.reloadUntil[name]) {
+          gameState.ammo[name] = weapon.magazineSize;
+          gameState.reloadUntil[name] = 0;
+        }
+      });
+      const speedState = gameState.speedUntil > now ? " · Speed active" : "";
+      const shieldState = gameState.shieldUntil > now ? " · Shield active" : "";
+      const hiddenState = gameState.hidden ? " · HIDDEN (being searched)" : "";
+      const healthText = `HP ${gameState.health}/${playerMaxHealth} · Armor ${gameState.armor}/${playerMaxArmor} · Tries ${triesRemaining}/${maxStageTries}`;
+      const healthRatio = gameState.health / playerMaxHealth;
+      const armorRatio = gameState.armor / playerMaxArmor;
+      const progress = gameState.stageIndex === stageSequence.length - 1
+        ? `Stage 6/6 · ${healthText} · FINISH`
+        : gameState.location === "wall"
+          ? `Stage 4/6 · ${healthText} · Maze`
+          : `Stage ${gameState.stageIndex + 1}/6 · ${healthText} · Wave ${gameState.wave}/2 · ${gameState.defeated}/${gameState.enemies.length}`;
+      gameStats.textContent = `${progress}${hiddenState}${speedState}${shieldState}`;
+      gameHealthMeter.setAttribute("aria-valuenow", gameState.health);
+      gameHealthMeter.setAttribute("aria-valuemax", playerMaxHealth);
+      gameHealthMeter.setAttribute("aria-valuetext", `${gameState.health} out of ${playerMaxHealth}`);
+      gameHealthMeter.dataset.level = healthRatio > .6 ? "high" : healthRatio > .3 ? "medium" : "low";
+      gameHealthFill.style.width = `${healthRatio * 100}%`;
+      gameArmorMeter.setAttribute("aria-valuenow", gameState.armor);
+      gameArmorMeter.setAttribute("aria-valuemax", playerMaxArmor);
+      gameArmorMeter.setAttribute("aria-valuetext", `${gameState.armor} out of ${playerMaxArmor}`);
+      gameArmorFill.style.width = `${armorRatio * 100}%`;
+      document.querySelectorAll("[data-ammo]").forEach((counter) => {
+        const reloadRemaining = gameState.reloadUntil[counter.dataset.ammo] - now;
+        counter.textContent = reloadRemaining > 0
+          ? `${Math.ceil(reloadRemaining)}s`
+          : gameState.ammo[counter.dataset.ammo];
+      });
+      document.querySelector("#speed-count").textContent = gameState.speedUntil > now
+        ? `${Math.ceil(gameState.speedUntil - now)}s`
+        : gameState.boostCharges;
+      document.querySelector("#shield-count").textContent = gameState.shieldUntil > now
+        ? `${Math.ceil(gameState.shieldUntil - now)}s`
+        : gameState.shieldCharges;
+      speedButton.disabled = gameState.boostCharges === 0 || gameState.speedUntil > now;
+      shieldButton.disabled = gameState.shieldCharges === 0 || gameState.shieldUntil > now;
+      armorRefillButton.disabled = gameState.paused || gameState.gameOver
+        || gameState.armor === playerMaxArmor || gameState.armorRefills === 0;
+      healthRefillButton.disabled = gameState.paused || gameState.gameOver
+        || gameState.health === playerMaxHealth || gameState.healthRefills === 0;
+      document.querySelector("#armor-refill-count").textContent = gameState.armorRefills;
+      document.querySelector("#health-refill-count").textContent = gameState.healthRefills;
+      weaponButtons.forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.weapon === gameState.weapon));
+      });
+    }
+
+    function getCoverSpots() {
+      if (gameState.location === "wall") return [];
+      const sector = Math.floor(gameState.z / 42);
+      const base = sector * 42;
+      const names = gameState.location === "desert"
+        ? ["sand hill", "sandstone rock", "dune ridge"]
+        : gameState.location === "ice"
+          ? ["snow bank", "ice boulder", "snow ridge"]
+          : gameState.location === "crystals"
+            ? ["crystal cluster", "crystal spire", "crystal ridge"]
+          : ["rock", "fallen log", "mossy boulder"];
+      return [
+        { x: -4, z: base + 8, name: names[0] },
+        { x: 4, z: base + 22, name: names[1] },
+        { x: -1, z: base + 38, name: names[2] }
+      ];
+    }
+
+    function toggleHide() {
+      if (gameState.gameOver || gameState.paused) return;
+      if (gameState.hidden) {
+        gameState.hidden = false;
+        gameState.coverSpot = null;
+        gameSubtitle.textContent = "You left cover. The viruses are tracking you.";
+      } else if (gameState.location === "wall") {
+        const column = Math.floor((gameState.x + mazeTileSize * 4.5) / mazeTileSize);
+        const row = Math.floor(gameState.z / mazeTileSize);
+        const left = (column - 4.5) * mazeTileSize;
+        const right = left + mazeTileSize;
+        const top = row * mazeTileSize;
+        const bottom = top + mazeTileSize;
+        const nearbyWalls = [
+          { wall: mazeLayout[row]?.[column - 1] !== ".", distance: gameState.x - left },
+          { wall: mazeLayout[row]?.[column + 1] !== ".", distance: right - gameState.x },
+          { wall: mazeLayout[row - 1]?.[column] !== ".", distance: gameState.z - top },
+          { wall: mazeLayout[row + 1]?.[column] !== ".", distance: bottom - gameState.z }
+        ].filter((side) => side.wall).sort((first, second) => first.distance - second.distance);
+        if (!nearbyWalls.length || nearbyWalls[0].distance > 2) {
+          gameSubtitle.textContent = "Move close to a maze wall and press C to hide.";
+          return;
+        }
+        gameState.hidden = true;
+        gameState.coverSpot = { x: gameState.x, z: gameState.z, name: "maze wall" };
+        gameSubtitle.textContent = "Hidden beside a maze wall. The viruses are searching.";
+      } else {
+        const cover = getCoverSpots()
+          .map((spot) => ({ spot, distance: Math.hypot(gameState.x - spot.x, gameState.z - spot.z) }))
+          .sort((first, second) => first.distance - second.distance)[0];
+        if (!cover || cover.distance > 4.5) {
+          gameSubtitle.textContent = "Move close to a rock, snow bank, or sand hill and press C to hide.";
+          return;
+        }
+        gameState.hidden = true;
+        gameState.coverSpot = cover.spot;
+        gameSubtitle.textContent = `Hidden behind the ${cover.spot.name}. The viruses are searching.`;
+      }
+      updateGameStats();
+    }
+
+    function useSpeedBoost() {
+      const now = performance.now() / 1000;
+      if (gameState.gameOver || gameState.paused || gameState.hidden || gameState.boostCharges <= 0 || gameState.speedUntil > now) return;
+      gameState.boostCharges -= 1;
+      gameState.speedUntil = now + 5;
+      updateGameStats();
+    }
+
+    function useShield() {
+      const now = performance.now() / 1000;
+      if (gameState.gameOver || gameState.paused || gameState.shieldCharges <= 0 || gameState.shieldUntil > now) return;
+      gameState.shieldCharges -= 1;
+      gameState.shieldUntil = now + 6;
+      updateGameStats();
+    }
+
+    function refillArmor() {
+      if (gameState.gameOver || gameState.paused || gameState.armorRefills <= 0 || gameState.armor === playerMaxArmor) return;
+      gameState.armorRefills -= 1;
+      gameState.armor = playerMaxArmor;
+      gameSubtitle.textContent = "Armor restored to full.";
+      updateGameStats();
+    }
+
+    function refillHealth() {
+      if (gameState.gameOver || gameState.paused || gameState.healthRefills <= 0 || gameState.health === playerMaxHealth) return;
+      gameState.healthRefills -= 1;
+      gameState.health = playerMaxHealth;
+      gameSubtitle.textContent = "Health restored to full.";
+      updateGameStats();
+    }
+
+    function selectWeapon(name) {
+      if (gameState.paused || !weaponStats[name]) return;
+      gameState.weapon = name;
+      updateGameStats();
+    }
+
+    function resetCombat() {
+      gameState.health = playerMaxHealth;
+      gameState.armor = playerMaxArmor;
+      gameState.armorRefills = maxRefillCharges;
+      gameState.healthRefills = maxRefillCharges;
+      gameState.defeated = 0;
+      gameState.wave = 1;
+      gameState.stageCleared = false;
+      gameState.bridgeHint = "";
+      gameState.enemies = createVirusWave(performance.now() / 1000, gameState.wave);
+      gameState.playerShots = [];
+      gameState.enemyShots = [];
+      gameState.ammo = { blaster: 80, rapid: 90, pulse: 36 };
+      gameState.reloadUntil = { blaster: 0, rapid: 0, pulse: 0 };
+      gameState.weapon = "blaster";
+      gameState.boostCharges = 3;
+      gameState.speedUntil = 0;
+      gameState.shieldCharges = 2;
+      gameState.shieldUntil = 0;
+      gameState.hidden = false;
+      gameState.coverSpot = null;
+      gameState.lastPlayerShot = 0;
+      gameState.gameOver = false;
+      gameState.paused = false;
+      gameState.hitUntil = 0;
+      gameResult.hidden = true;
+      gamePausePanel.hidden = true;
+      gamePauseToggle.textContent = "Pause";
+      gamePauseToggle.setAttribute("aria-label", "Pause game");
+      updateGameStats();
+    }
+
+    function returnToHomeForRetry() {
+      gameState.paused = false;
+      gamePausePanel.hidden = true;
+      gamePauseToggle.textContent = "Pause";
+      gamePauseToggle.setAttribute("aria-label", "Pause game");
+      gameResult.hidden = true;
+      if (triesRemaining > 0) {
+        homeMessage.textContent = `You were defeated in ${stageSequence[checkpointStageIndex].title}. Your position is saved, with ${triesRemaining} ${triesRemaining === 1 ? "try" : "tries"} remaining.`;
+        homePlayButton.textContent = "Try Again";
+        homePlayButton.disabled = false;
+      } else {
+        homeMessage.textContent = "All three tries for this stage are used. Restart for three new tries at your checkpoint.";
+        homePlayButton.textContent = "No tries left";
+        homePlayButton.disabled = true;
+      }
+      homeScreen.hidden = false;
+      gameDialog.close();
+      homePlayButton.focus();
+    }
+
+    function firePlayerShot() {
+      if (!gameDialog.open || gameState.gameOver || gameState.paused || gameState.stageCleared) return;
+      const time = performance.now() / 1000;
+      const weaponName = gameState.weapon;
+      const weapon = weaponStats[weaponName];
+      if (gameState.ammo[weaponName] <= 0) {
+        if (gameState.reloadUntil[weaponName] === 0) gameState.reloadUntil[weaponName] = time + 3;
+        gameSubtitle.textContent = `${weaponName.charAt(0).toUpperCase()}${weaponName.slice(1)} reloading.`;
+        updateGameStats();
+        return;
+      }
+      if (time - gameState.lastPlayerShot < weapon.cooldown) return;
+      if (gameState.hidden) {
+        gameState.hidden = false;
+        gameState.coverSpot = null;
+        gameSubtitle.textContent = "Firing gave away your hiding spot!";
+      }
+      gameState.lastPlayerShot = time;
+      gameState.ammo[weaponName] -= 1;
+      if (gameState.ammo[weaponName] === 0) gameState.reloadUntil[weaponName] = time + 3;
+      let target = null;
+      let targetDistance = 48;
+      gameState.enemies.forEach((enemy) => {
+        if (enemy.health <= 0) return;
+        const dx = enemy.x - gameState.x;
+        const dz = enemy.z - gameState.z;
+        const distance = Math.hypot(dx, dz);
+        const angle = Math.atan2(dx, dz) - gameState.yaw;
+        const aimError = Math.atan2(Math.sin(angle), Math.cos(angle));
+        if (distance < targetDistance && Math.abs(aimError) < .18) {
+          target = enemy;
+          targetDistance = distance;
+        }
+      });
+
+      if (target) {
+        target.health = Math.max(0, target.health - weapon.damage);
+        if (target.health === 0) {
+          gameState.defeated += 1;
+          if (gameState.defeated === gameState.enemies.length) {
+            if (gameState.wave === 1) {
+              gameState.wave = 2;
+              gameState.defeated = 0;
+              gameState.enemies = createVirusWave(time, gameState.wave);
+              gameState.enemyShots = [];
+              gameSubtitle.textContent = `Wave 2: eight viruses with ${virusWaveTwoHealth} health each are closing in from every direction!`;
+            } else {
+              gameState.stageCleared = true;
+              gameState.enemyShots = [];
+              gameSubtitle.textContent = "Stage cleared! Find the open bridge to the next location.";
+            }
+          }
+        }
+      }
+      gameState.playerShots.push({
+        x: gameState.x,
+        z: gameState.z,
+        yaw: gameState.yaw,
+        createdAt: time,
+        distance: targetDistance,
+        weapon: gameState.weapon
+      });
+      updateGameStats();
+    }
+
+    function togglePause() {
+      if (!gameDialog.open || gameState.gameOver) return;
+      gameState.paused = !gameState.paused;
+      gamePausePanel.hidden = !gameState.paused;
+      gamePauseToggle.textContent = gameState.paused ? "Resume" : "Pause";
+      gamePauseToggle.setAttribute("aria-label", gameState.paused ? "Resume game" : "Pause game");
+      if (gameState.paused) {
+        pressedKeys.clear();
+        pressedTouches.clear();
+        document.querySelectorAll(".game-pad button").forEach((button) => button.classList.remove("is-held"));
+      } else {
+        gameState.lastTime = performance.now();
+      }
+      updateGameStats();
+    }
+
+    function updateCombat(time, delta) {
+      if (gameState.gameOver || gameState.paused) return;
+      let toolsChanged = false;
+      if (gameState.speedUntil > 0 && time >= gameState.speedUntil) {
+        gameState.speedUntil = 0;
+        toolsChanged = true;
+      }
+      if (gameState.shieldUntil > 0 && time >= gameState.shieldUntil) {
+        gameState.shieldUntil = 0;
+        toolsChanged = true;
+      }
+      if (gameState.stageCleared) {
+        if (toolsChanged) updateGameStats();
+        return;
+      }
+      gameState.enemies.forEach((enemy) => {
+        if (enemy.health <= 0) return;
+        const targetX = gameState.hidden ? gameState.coverSpot.x : gameState.x;
+        const targetZ = gameState.hidden ? gameState.coverSpot.z : gameState.z;
+        const dx = targetX - enemy.x;
+        const dz = targetZ - enemy.z;
+        const distance = Math.hypot(dx, dz);
+        const chaseSpeed = gameState.wave === 1 ? .55 : 1.35;
+        if (distance > 2.5) {
+          enemy.x += dx / distance * chaseSpeed * delta;
+          enemy.z += dz / distance * chaseSpeed * delta;
+        }
+        if (time >= enemy.nextShot) {
+          gameState.enemyShots.push({
+            x: enemy.x,
+            z: enemy.z,
+            targetX: targetX,
+            targetZ: targetZ,
+            createdAt: time,
+            duration: gameState.wave === 1 ? .9 : .65
+          });
+          enemy.nextShot = time + (gameState.wave === 1 ? 2.7 : 1.8) + enemy.phase * .12;
+        }
+      });
+
+      gameState.enemyShots = gameState.enemyShots.filter((shot) => {
+        const progress = (time - shot.createdAt) / shot.duration;
+        const x = shot.x + (shot.targetX - shot.x) * progress;
+        const z = shot.z + (shot.targetZ - shot.z) * progress;
+        if (progress < 1) return true;
+        if (!gameState.hidden && time >= gameState.shieldUntil && Math.hypot(gameState.x - x, gameState.z - z) < 1.8) {
+          if (gameState.armor > 0) gameState.armor -= 1;
+          else gameState.health = Math.max(0, gameState.health - 1);
+          gameState.hitUntil = time + .35;
+          if (gameState.health === 0) {
+            gameState.gameOver = true;
+            pressedKeys.clear();
+            pressedTouches.clear();
+            triesRemaining = Math.max(0, triesRemaining - 1);
+            resumePosition = {
+              stageIndex: gameState.stageIndex,
+              x: gameState.x,
+              z: gameState.z,
+              yaw: gameState.yaw
+            };
+            saveProgress();
+            updateGameStats();
+            returnToHomeForRetry();
+          } else {
+            updateGameStats();
+          }
+        }
+        return false;
+      });
+      if (gameState.hidden && gameState.enemies.some((enemy) => enemy.health > 0
+        && Math.hypot(enemy.x - gameState.coverSpot.x, enemy.z - gameState.coverSpot.z) < 3.2)) {
+        gameState.hidden = false;
+        gameState.coverSpot = null;
+        gameSubtitle.textContent = "The viruses found your cover!";
+        updateGameStats();
+      }
+      gameState.playerShots = gameState.playerShots.filter((shot) => time - shot.createdAt < shot.distance / weaponStats[shot.weapon].projectileSpeed);
+      if (toolsChanged) updateGameStats();
+    }
+
+    function drawFallbackVirus(ctx, x, y, radius) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.strokeStyle = "#6b2947";
+      ctx.lineWidth = Math.max(2, radius * .12);
+      for (let spike = 0; spike < 10; spike += 1) {
+        const angle = spike * Math.PI / 5;
+        ctx.beginPath();
+        ctx.moveTo(Math.cos(angle) * radius * .72, Math.sin(angle) * radius * .72);
+        ctx.lineTo(Math.cos(angle) * radius * 1.16, Math.sin(angle) * radius * 1.16);
+        ctx.stroke();
+        ctx.fillStyle = "#f4a1b5";
+        ctx.beginPath();
+        ctx.arc(Math.cos(angle) * radius * 1.16, Math.sin(angle) * radius * 1.16, radius * .12, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.fillStyle = "#c63d66";
+      ctx.beginPath();
+      ctx.arc(0, 0, radius * .8, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#fff4df";
+      ctx.beginPath();
+      ctx.arc(-radius * .25, -radius * .08, radius * .1, 0, Math.PI * 2);
+      ctx.arc(radius * .25, -radius * .08, radius * .1, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#49273a";
+      ctx.beginPath();
+      ctx.arc(-radius * .25, -radius * .08, radius * .045, 0, Math.PI * 2);
+      ctx.arc(radius * .25, -radius * .08, radius * .045, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawCombat(camera, time) {
+      const ctx = gameContext;
+      gameState.enemies.forEach((enemy) => {
+        if (enemy.health <= 0) return;
+        const point = projectPoint(enemy.x, enemy.z, 1.55, camera);
+        if (!point || point.x < -80 || point.x > canvasWidth + 80) return;
+        const radius = Math.max(10, Math.min(48, point.scale * (gameState.wave === 2 ? 2.1 : 1.8)));
+        ctx.fillStyle = "rgba(86, 33, 54, .24)";
+        ctx.beginPath();
+        ctx.ellipse(point.x, point.y + radius * 1.05, radius * .9, radius * .22, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(point.x, point.y, radius, 0, Math.PI * 2);
+        ctx.clip();
+        if (virusSprite.complete && virusSprite.naturalWidth > 0) {
+          ctx.drawImage(virusSprite, point.x - radius, point.y - radius, radius * 2, radius * 2);
+        } else {
+          ctx.restore();
+          drawFallbackVirus(ctx, point.x, point.y, radius);
+          ctx.save();
+        }
+        ctx.restore();
+        ctx.strokeStyle = "#6b2947";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(point.x, point.y, radius, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.save();
+        ctx.translate(point.x + radius * .52, point.y + radius * .18);
+        ctx.rotate(.18);
+        ctx.fillStyle = "#443b46";
+        ctx.fillRect(-radius * .08, -radius * .12, radius * .72, Math.max(3, radius * .18));
+        ctx.fillRect(radius * .05, radius * .04, radius * .2, radius * .28);
+        ctx.fillStyle = "#d8c18d";
+        ctx.fillRect(radius * .54, -radius * .09, radius * .15, Math.max(2, radius * .12));
+        ctx.restore();
+        const healthSegment = radius * 1.8 / enemy.maxHealth;
+        for (let health = 0; health < enemy.maxHealth; health += 1) {
+          ctx.fillStyle = health < enemy.health ? "#fff3dc" : "rgba(55, 37, 45, .55)";
+          ctx.fillRect(point.x - radius * .9 + health * healthSegment, point.y - radius - 7, healthSegment - 1, 3);
+        }
+      });
+
+      gameState.enemyShots.forEach((shot) => {
+        const progress = Math.min(1, (time - shot.createdAt) / shot.duration);
+        const x = shot.x + (shot.targetX - shot.x) * progress;
+        const z = shot.z + (shot.targetZ - shot.z) * progress;
+        const point = projectPoint(x, z, 1.45, camera);
+        if (!point) return;
+        ctx.fillStyle = "rgba(247, 66, 94, .28)";
+        ctx.beginPath();
+        ctx.arc(point.x, point.y, Math.max(6, point.scale * .5), 0, Math.PI * 2);
+        ctx.fill();
+        drawFallbackVirus(ctx, point.x, point.y, Math.max(3, Math.min(10, point.scale * .27)));
+      });
+
+      gameState.playerShots.forEach((shot) => {
+        const projectileSpeed = weaponStats[shot.weapon].projectileSpeed;
+        const distance = Math.min(shot.distance, (time - shot.createdAt) * projectileSpeed + 1);
+        const x = shot.x + Math.sin(shot.yaw) * distance;
+        const z = shot.z + Math.cos(shot.yaw) * distance;
+        const tip = projectPoint(x, z, 1.55, camera);
+        const tail = projectPoint(
+          shot.x + Math.sin(shot.yaw) * Math.max(0, distance - 1.8),
+          shot.z + Math.cos(shot.yaw) * Math.max(0, distance - 1.8),
+          1.55,
+          camera
+        );
+        if (!tip || !tail) return;
+        ctx.strokeStyle = shot.weapon === "pulse" ? "rgba(255, 101, 193, .95)" : shot.weapon === "rapid" ? "rgba(139, 234, 255, .95)" : "rgba(255, 246, 173, .95)";
+        ctx.lineWidth = Math.max(2, tip.scale * (shot.weapon === "pulse" ? .32 : .16));
+        ctx.beginPath();
+        ctx.moveTo(tail.x, tail.y);
+        ctx.lineTo(tip.x, tip.y);
+        ctx.stroke();
+      });
+      if (time < gameState.hitUntil) {
+        ctx.fillStyle = "rgba(214, 45, 70, .16)";
+        ctx.fillRect(0, 0, canvasWidth, canvasHeight);
+      }
+    }
+
+    function drawCover(camera) {
+      const ctx = gameContext;
+      const palette = gameState.location === "desert"
+        ? ["#80543a", "#d3a86f", "#efd39a"]
+        : gameState.location === "ice"
+          ? ["#6e929b", "#b9dbe0", "#f3fbf7"]
+          : gameState.location === "crystals"
+            ? ["#554b8b", "#9d8bd4", "#e7d8ff"]
+          : ["#4c5445", "#77745d", "#a49b78"];
+      getCoverSpots().forEach((spot) => {
+        const base = projectPoint(spot.x, spot.z, 0, camera);
+        const top = projectPoint(spot.x, spot.z, 1.65, camera);
+        if (!base || !top || base.x < -90 || base.x > canvasWidth + 90) return;
+        const radius = Math.max(12, Math.min(68, base.scale * 1.05));
+        const height = Math.max(9, Math.min(54, base.y - top.y));
+        ctx.fillStyle = "rgba(31, 39, 34, .24)";
+        ctx.beginPath();
+        ctx.ellipse(base.x, base.y, radius * 1.15, radius * .28, 0, 0, Math.PI * 2);
+        ctx.fill();
+        const surface = ctx.createLinearGradient(base.x, base.y - height, base.x, base.y);
+        surface.addColorStop(0, palette[2]);
+        surface.addColorStop(.58, palette[1]);
+        surface.addColorStop(1, palette[0]);
+        ctx.fillStyle = surface;
+        ctx.beginPath();
+        ctx.moveTo(base.x - radius, base.y);
+        ctx.quadraticCurveTo(base.x - radius * .94, base.y - height * .78, base.x - radius * .24, base.y - height);
+        ctx.quadraticCurveTo(base.x + radius * .27, base.y - height * 1.1, base.x + radius * .7, base.y - height * .62);
+        ctx.quadraticCurveTo(base.x + radius * 1.08, base.y - height * .35, base.x + radius, base.y);
+        ctx.closePath();
+        ctx.fill();
+        const activeCover = Boolean(gameState.hidden && gameState.coverSpot
+          && gameState.coverSpot.x === spot.x && gameState.coverSpot.z === spot.z);
+        ctx.strokeStyle = activeCover ? "#fff4b1" : palette[0];
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        if (activeCover) {
+          ctx.fillStyle = "#fff4b1";
+          ctx.font = "700 10px system-ui, sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText("HIDDEN", base.x, base.y - height - 7);
+        }
+      });
+    }
+
+    function getStageGateZ() {
+      return gameState.location === "wall" ? mazeTileSize * mazeLayout.length + 3.5 : 30;
+    }
+
+    function drawStageBridge(camera) {
+      if (gameState.location === "mitochondrion") return;
+      const gateZ = getStageGateZ();
+      const startZ = gameState.location === "wall" ? gateZ - 8 : gateZ - 11;
+      const halfWidth = gameState.location === "wall" ? 1.55 : 3.4;
+      const palette = gameState.location === "ice"
+        ? { deck: "#789ba4", plank: "#a9c5c6", rail: "#e7f7f4", gate: "#6c4858" }
+        : gameState.location === "desert"
+          ? { deck: "#a9673f", plank: "#d6a36d", rail: "#edd19a", gate: "#8d413a" }
+          : gameState.location === "crystals"
+            ? { deck: "#645b9c", plank: "#b9a9e2", rail: "#e6dbff", gate: "#d45d82" }
+            : { deck: "#745941", plank: "#bd9b68", rail: "#e1c98b", gate: "#a94e3d" };
+      projectedPolygon([
+        [-halfWidth, startZ, .08], [halfWidth, startZ, .08],
+        [halfWidth, gateZ, .08], [-halfWidth, gateZ, .08]
+      ], camera, palette.deck, "#efe1b7");
+      for (let z = startZ + .8; z < gateZ; z += 1.2) {
+        projectedPolygon([
+          [-halfWidth, z, .1], [halfWidth, z, .1],
+          [halfWidth, z + .18, .1], [-halfWidth, z + .18, .1]
+        ], camera, palette.plank, "#655747");
+      }
+      for (const side of [-1, 1]) {
+        projectedPolygon([
+          [side * halfWidth, startZ, .1], [side * (halfWidth + .16), startZ, .1],
+          [side * (halfWidth + .16), gateZ, .1], [side * halfWidth, gateZ, .1]
+        ], camera, palette.rail);
+        projectedPolygon([
+          [side * halfWidth, startZ, .1], [side * halfWidth, startZ, 1.4],
+          [side * halfWidth, gateZ, 1.4], [side * halfWidth, gateZ, .1]
+        ], camera, palette.rail);
+      }
+      if (!gameState.stageCleared) {
+        projectedPolygon([
+          [-halfWidth, gateZ - .25, 0], [halfWidth, gateZ - .25, 0],
+          [halfWidth, gateZ - .25, 2.2], [-halfWidth, gateZ - .25, 2.2]
+        ], camera, palette.gate, "#fff0c7");
+      } else {
+        projectedPolygon([
+          [-halfWidth, gateZ - .2, .12], [halfWidth, gateZ - .2, .12],
+          [halfWidth, gateZ + .2, .12], [-halfWidth, gateZ + .2, .12]
+        ], camera, "#d5e894", "#fbf6bd");
+      }
+    }
+
+    function mazeCellIsOpen(x, z) {
+      const column = Math.floor((x + mazeTileSize * 4.5) / mazeTileSize);
+      const row = Math.floor(z / mazeTileSize);
+      if (column < 0 || column >= mazeLayout[0].length) return false;
+      if (row < 0 || row >= mazeLayout.length) return Math.abs(x) < mazeTileSize * .5;
+      return mazeLayout[row][column] === ".";
+    }
+
+    function canMoveInMaze(x, z) {
+      const radius = .42;
+      return [
+        [x - radius, z - radius], [x + radius, z - radius],
+        [x - radius, z + radius], [x + radius, z + radius]
+      ].every(([testX, testZ]) => mazeCellIsOpen(testX, testZ));
+    }
+
+    function drawWallMaze(time, moving) {
+      const ctx = gameContext;
+      const width = canvasWidth;
+      const height = canvasHeight;
+      const horizon = height * (.38 + gameState.pitch * .002);
+      const camera = {
+        x: gameState.x - Math.sin(gameState.yaw) * 6,
+        z: gameState.z - Math.cos(gameState.yaw) * 6,
+        sin: Math.sin(gameState.yaw),
+        cos: Math.cos(gameState.yaw),
+        eye: 2.7,
+        horizon,
+        focal: height * .92
+      };
+      const sky = ctx.createLinearGradient(0, 0, 0, horizon);
+      sky.addColorStop(0, "#788d83");
+      sky.addColorStop(1, "#d7d0ac");
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, width, height);
+      const ground = ctx.createLinearGradient(0, horizon, 0, height);
+      ground.addColorStop(0, "#a29b72");
+      ground.addColorStop(1, "#534f3e");
+      ctx.fillStyle = ground;
+      ctx.fillRect(0, horizon, width, height - horizon);
+
+      const walls = [];
+      mazeLayout.forEach((row, rowIndex) => {
+        for (let column = 0; column < row.length; column += 1) {
+          const x = (column - 4.5) * mazeTileSize;
+          const z = rowIndex * mazeTileSize;
+          if (row[column] === ".") {
+            projectedPolygon([
+              [x, z, .02], [x + mazeTileSize, z, .02],
+              [x + mazeTileSize, z + mazeTileSize, .02], [x, z + mazeTileSize, .02]
+            ], "#8c8868");
+          } else {
+            walls.push({ x, z, distance: Math.hypot(x - gameState.x, z - gameState.z), rowIndex, column });
+          }
+        }
+      });
+      walls.sort((first, second) => second.distance - first.distance);
+      walls.forEach((wall) => {
+        if (wall.distance > 48) return;
+        const x = wall.x;
+        const z = wall.z;
+        const right = x + mazeTileSize;
+        const back = z + mazeTileSize;
+        const top = 3.6;
+        const shade = (wall.rowIndex + wall.column) % 2 ? "#69684e" : "#777455";
+        projectedPolygon([
+          [x, z, 0], [right, z, 0], [right, z, top], [x, z, top]
+        ], shade, "#c2b98b");
+        projectedPolygon([
+          [x, z, 0], [x, back, 0], [x, back, top], [x, z, top]
+        ], "#525644", "#aaa47a");
+        projectedPolygon([
+          [right, z, 0], [right, back, 0], [right, back, top], [right, z, top]
+        ], "#5d6049", "#aaa47a");
+        projectedPolygon([
+          [x, z, top], [right, z, top], [right, back, top], [x, back, top]
+        ], "#b2a77e", "#d5ca9d");
+      });
+      drawStageBridge(camera);
+      drawCharacter(moving, time);
+      ctx.fillStyle = "rgba(255, 247, 220, .88)";
+      ctx.beginPath();
+      ctx.arc(width / 2, height * .51, 2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawLandscape(time, moving) {
+      if (!canvasWidth || !canvasHeight) return;
+      const ctx = gameContext;
+      const width = canvasWidth;
+      const height = canvasHeight;
+      const horizon = height * (.39 + gameState.pitch * .002);
+      const camera = {
+        x: gameState.x - Math.sin(gameState.yaw) * 6,
+        z: gameState.z - Math.cos(gameState.yaw) * 6,
+        sin: Math.sin(gameState.yaw),
+        cos: Math.cos(gameState.yaw),
+        eye: 2.7,
+        horizon,
+        focal: height * .92
+      };
+
+      const sky = ctx.createLinearGradient(0, 0, 0, horizon * 1.8);
+      sky.addColorStop(0, "#91c5ca");
+      sky.addColorStop(.58, "#c4dfcf");
+      sky.addColorStop(1, "#f2ddb2");
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, width, height);
+
+      const sunX = width * .76 - Math.sin(gameState.yaw) * width * .08;
+      const sunY = height * .17;
+      const sunGlow = ctx.createRadialGradient(sunX, sunY, 2, sunX, sunY, height * .14);
+      sunGlow.addColorStop(0, "rgba(255, 242, 190, .8)");
+      sunGlow.addColorStop(1, "rgba(255, 242, 190, 0)");
+      ctx.fillStyle = sunGlow;
+      ctx.fillRect(sunX - height * .15, sunY - height * .15, height * .3, height * .3);
+      ctx.fillStyle = "#fff0bc";
+      ctx.beginPath();
+      ctx.arc(sunX, sunY, Math.max(13, height * .027), 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#72958c";
+      ctx.beginPath();
+      ctx.moveTo(0, horizon * .98);
+      ctx.lineTo(width * .12, horizon * .37);
+      ctx.lineTo(width * .22, horizon * .83);
+      ctx.lineTo(width * .37, horizon * .28);
+      ctx.lineTo(width * .55, horizon * .89);
+      ctx.lineTo(width * .72, horizon * .42);
+      ctx.lineTo(width * .86, horizon * .76);
+      ctx.lineTo(width, horizon * .32);
+      ctx.lineTo(width, horizon * 1.35);
+      ctx.lineTo(0, horizon * 1.35);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = "#8baa83";
+      ctx.beginPath();
+      ctx.moveTo(0, horizon * 1.13);
+      ctx.quadraticCurveTo(width * .16, horizon * .61, width * .34, horizon * 1.04);
+      ctx.quadraticCurveTo(width * .54, horizon * .54, width * .72, horizon * 1.07);
+      ctx.quadraticCurveTo(width * .88, horizon * .57, width, horizon * .96);
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      ctx.fill();
+
+      const ground = ctx.createLinearGradient(0, horizon, 0, height);
+      ground.addColorStop(0, "#718d62");
+      ground.addColorStop(.38, "#72915e");
+      ground.addColorStop(1, "#385b42");
+      ctx.fillStyle = ground;
+      ctx.fillRect(0, horizon, width, height - horizon);
+
+      projectedPolygon([
+        [-22, gameState.z + 78, 0], [22, gameState.z + 78, 0],
+        [16, gameState.z + 43, 0], [9, gameState.z + 32, 0],
+        [-9, gameState.z + 32, 0], [-16, gameState.z + 43, 0]
+      ], camera, "#75b6ad");
+      for (let reflection = 0; reflection < 13; reflection += 1) {
+        const z = gameState.z + 36 + reflection * 3.1;
+        const left = projectPoint(-7 + Math.sin(reflection * 2) * 2, z, .03, camera);
+        const right = projectPoint(7 + Math.cos(reflection * 2) * 2, z, .03, camera);
+        if (left && right) {
+          ctx.strokeStyle = `rgba(228, 244, 205, ${.08 + (reflection % 3) * .035})`;
+          ctx.lineWidth = Math.max(1, left.scale * .035);
+          ctx.beginPath();
+          ctx.moveTo(left.x, left.y);
+          ctx.lineTo(right.x, right.y);
+          ctx.stroke();
+        }
+      }
+
+      projectedPolygon([
+        [-1.2, gameState.z + 1, .02], [1.2, gameState.z + 1, .02],
+        [2.4, gameState.z + 16, .02], [4.1, gameState.z + 31, .02],
+        [-4.1, gameState.z + 31, .02], [-2.4, gameState.z + 16, .02]
+      ], camera, "#bdac7e");
+      projectedPolygon([
+        [-.94, gameState.z + 1, .04], [.94, gameState.z + 1, .04],
+        [1.92, gameState.z + 16, .04], [3.3, gameState.z + 31, .04],
+        [-3.3, gameState.z + 31, .04], [-1.92, gameState.z + 16, .04]
+      ], camera, "#d4c393");
+
+      const trees = [];
+      const firstRow = Math.floor((gameState.z + 10) / 11);
+      for (let row = firstRow; row < firstRow + 12; row += 1) {
+        const z = row * 11 + 12;
+        const offset = (seededValue(row + 5) - .5) * 4;
+        for (const side of [-1, 1]) {
+          for (let cluster = 0; cluster < 3; cluster += 1) {
+            const seed = row * 13 + cluster * 7 + (side + 1) * 19;
+            const distance = 9 + cluster * 5 + seededValue(seed) * 3;
+            trees.push({
+              x: side * distance + offset + (seededValue(seed + 3) - .5) * 3,
+              z: z + (seededValue(seed + 2) - .5) * 6,
+              height: 4.5 + seededValue(seed + 4) * 3.8,
+              width: 1.05 + seededValue(seed + 8) * .55,
+              trunk: seededValue(seed + 9) > .5 ? "#73583f" : "#564c3b",
+              colors: seededValue(seed + 1) > .5 ? ["#426e58", "#588264", "#719875"] : ["#466c55", "#5b805c", "#739264"]
+            });
+          }
+        }
+      }
+      trees.sort((first, second) => second.z - first.z);
+      trees.forEach((tree) => drawPine(tree, camera));
+
+      const flowers = projectPoint(-3.1, gameState.z + 4.2, 0, camera);
+      if (flowers) {
+        const size = Math.max(2, flowers.scale * .08);
+        for (let index = 0; index < 5; index += 1) {
+          ctx.fillStyle = index % 2 ? "#f5d875" : "#f1c8b7";
+          ctx.beginPath();
+          ctx.arc(flowers.x + index * size * 2.7, flowers.y - size, size, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      drawStageBridge(camera);
+      drawCombat(camera, time);
+      drawCover(camera);
+      drawCharacter(moving, time);
+      ctx.fillStyle = "rgba(255, 248, 220, .88)";
+      ctx.beginPath();
+      ctx.arc(width / 2, height * .51, 2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawIceLandscape(time, moving) {
+      if (!canvasWidth || !canvasHeight) return;
+      const ctx = gameContext;
+      const width = canvasWidth;
+      const height = canvasHeight;
+      const horizon = height * (.4 + gameState.pitch * .002);
+      const camera = {
+        x: gameState.x - Math.sin(gameState.yaw) * 6,
+        z: gameState.z - Math.cos(gameState.yaw) * 6,
+        sin: Math.sin(gameState.yaw),
+        cos: Math.cos(gameState.yaw),
+        eye: 2.7,
+        horizon,
+        focal: height * .92
+      };
+
+      const sky = ctx.createLinearGradient(0, 0, 0, horizon * 1.65);
+      sky.addColorStop(0, "#83b8d2");
+      sky.addColorStop(.52, "#c8e3ec");
+      sky.addColorStop(1, "#f2f8f6");
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, width, height);
+
+      const sunX = width * .78 - Math.sin(gameState.yaw) * width * .06;
+      const sunY = height * .15;
+      const glow = ctx.createRadialGradient(sunX, sunY, 2, sunX, sunY, height * .16);
+      glow.addColorStop(0, "rgba(255,255,255,.62)");
+      glow.addColorStop(1, "rgba(219,245,255,0)");
+      ctx.fillStyle = glow;
+      ctx.fillRect(sunX - height * .17, sunY - height * .17, height * .34, height * .34);
+
+      ctx.fillStyle = "#88acbd";
+      ctx.beginPath();
+      ctx.moveTo(0, horizon * 1.02);
+      ctx.lineTo(width * .12, horizon * .23);
+      ctx.lineTo(width * .24, horizon * 1.02);
+      ctx.lineTo(width * .41, horizon * .14);
+      ctx.lineTo(width * .59, horizon * 1.04);
+      ctx.lineTo(width * .77, horizon * .26);
+      ctx.lineTo(width * .9, horizon * 1.03);
+      ctx.lineTo(width, horizon * .31);
+      ctx.lineTo(width, horizon * 1.4);
+      ctx.lineTo(0, horizon * 1.4);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = "#f4fbfc";
+      ctx.beginPath();
+      ctx.moveTo(width * .12, horizon * .23);
+      ctx.lineTo(width * .19, horizon * .68);
+      ctx.lineTo(width * .155, horizon * .58);
+      ctx.lineTo(width * .13, horizon * .73);
+      ctx.lineTo(width * .24, horizon * 1.02);
+      ctx.lineTo(width * .195, horizon * .42);
+      ctx.closePath();
+      ctx.moveTo(width * .41, horizon * .14);
+      ctx.lineTo(width * .52, horizon * .74);
+      ctx.lineTo(width * .47, horizon * .61);
+      ctx.lineTo(width * .44, horizon * .82);
+      ctx.lineTo(width * .59, horizon * 1.04);
+      ctx.lineTo(width * .48, horizon * .39);
+      ctx.closePath();
+      ctx.moveTo(width * .77, horizon * .26);
+      ctx.lineTo(width * .83, horizon * .72);
+      ctx.lineTo(width * .795, horizon * .61);
+      ctx.lineTo(width * .78, horizon * .75);
+      ctx.lineTo(width * .9, horizon * 1.03);
+      ctx.lineTo(width * .84, horizon * .43);
+      ctx.closePath();
+      ctx.fill();
+
+      const snowfield = ctx.createLinearGradient(0, horizon, 0, height);
+      snowfield.addColorStop(0, "#e7f2ef");
+      snowfield.addColorStop(.52, "#dcecf0");
+      snowfield.addColorStop(1, "#c4dce4");
+      ctx.fillStyle = snowfield;
+      ctx.fillRect(0, horizon, width, height - horizon);
+
+      ctx.fillStyle = "#b8d8df";
+      ctx.beginPath();
+      ctx.moveTo(0, horizon * 1.03);
+      ctx.quadraticCurveTo(width * .16, horizon * .68, width * .35, horizon * 1.05);
+      ctx.quadraticCurveTo(width * .55, horizon * .71, width * .72, horizon * 1.04);
+      ctx.quadraticCurveTo(width * .9, horizon * .66, width, horizon * .98);
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      ctx.fill();
+
+      projectedPolygon([
+        [-26, gameState.z + 78, 0], [26, gameState.z + 78, 0],
+        [18, gameState.z + 48, 0], [10, gameState.z + 35, 0],
+        [-10, gameState.z + 35, 0], [-18, gameState.z + 48, 0]
+      ], camera, "#8cc9d7", "#e7fbff", 3);
+      projectedPolygon([
+        [-22, gameState.z + 80, .02], [22, gameState.z + 80, .02],
+        [15, gameState.z + 49, .02], [8, gameState.z + 36, .02],
+        [-8, gameState.z + 36, .02], [-15, gameState.z + 49, .02]
+      ], camera, "#d9f4f4");
+      for (let reflection = 0; reflection < 15; reflection += 1) {
+        const z = gameState.z + 38 + reflection * 2.7;
+        const leftPoint = projectPoint(-7 + Math.sin(reflection * 2) * 2, z, .03, camera);
+        const rightPoint = projectPoint(7 + Math.cos(reflection * 2) * 2, z, .03, camera);
+        if (leftPoint && rightPoint) {
+          ctx.strokeStyle = `rgba(255,255,255,${.22 + (reflection % 3) * .1})`;
+          ctx.lineWidth = Math.max(1, leftPoint.scale * .04);
+          ctx.beginPath();
+          ctx.moveTo(leftPoint.x, leftPoint.y);
+          ctx.lineTo(rightPoint.x, rightPoint.y);
+          ctx.stroke();
+        }
+      }
+
+      projectedPolygon([
+        [-1.4, gameState.z + 1, .02], [1.4, gameState.z + 1, .02],
+        [3.8, gameState.z + 18, .02], [6.8, gameState.z + 36, .02],
+        [-6.8, gameState.z + 36, .02], [-3.8, gameState.z + 18, .02]
+      ], camera, "#bed8df", "#eaf7f8", 2);
+      projectedPolygon([
+        [-1.05, gameState.z + 1, .04], [1.05, gameState.z + 1, .04],
+        [3.1, gameState.z + 18, .04], [5.8, gameState.z + 36, .04],
+        [-5.8, gameState.z + 36, .04], [-3.1, gameState.z + 18, .04]
+      ], camera, "#d9e8e8");
+
+      const trees = [];
+      const firstRow = Math.floor((gameState.z + 10) / 12);
+      for (let row = firstRow; row < firstRow + 11; row += 1) {
+        const z = row * 12 + 14;
+        for (const side of [-1, 1]) {
+          for (let cluster = 0; cluster < 3; cluster += 1) {
+            const seed = row * 17 + cluster * 9 + (side + 1) * 23;
+            trees.push({
+              x: side * (10 + cluster * 5 + seededValue(seed) * 4) + (seededValue(seed + 3) - .5) * 3,
+              z: z + (seededValue(seed + 2) - .5) * 7,
+              height: 4.5 + seededValue(seed + 4) * 4,
+              width: 1.05 + seededValue(seed + 8) * .58,
+              trunk: "#637b83",
+              colors: ["#effaff", "#deeff1", "#c5e0e5"]
+            });
+          }
+        }
+      }
+      trees.sort((first, second) => second.z - first.z);
+      trees.forEach((tree) => drawPine(tree, camera));
+
+      for (let index = 0; index < 130; index += 1) {
+        const seed = index + 1;
+        const speed = 38 + seededValue(seed * 3) * 112;
+        const fall = (seededValue(seed * 5) * (height + 60) + time * speed) % (height + 60);
+        const drift = Math.sin(time * .65 + seed) * (8 + seededValue(seed * 7) * 19);
+        const x = ((seededValue(seed * 11) * width + drift + width) % width);
+        const size = 1 + seededValue(seed * 13) * 3.2;
+        ctx.strokeStyle = `rgba(255,255,255,${.42 + seededValue(seed * 17) * .48})`;
+        ctx.lineWidth = Math.max(1, size * .72);
+        ctx.beginPath();
+        ctx.moveTo(x, fall);
+        ctx.lineTo(x - drift * .11, fall + size * (1.8 + seededValue(seed * 19) * 2.7));
+        ctx.stroke();
+        if (size > 3 && index % 7 === 0) {
+          ctx.fillStyle = "rgba(232,250,255,.82)";
+          ctx.beginPath();
+          ctx.arc(x, fall + size, size * .45, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      drawStageBridge(camera);
+      drawCombat(camera, time);
+      drawCover(camera);
+      drawCharacter(moving, time);
+      ctx.fillStyle = "rgba(248, 254, 255, .9)";
+      ctx.beginPath();
+      ctx.arc(width / 2, height * .51, 2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawDesertLandscape(time, moving) {
+      if (!canvasWidth || !canvasHeight) return;
+      const ctx = gameContext;
+      const width = canvasWidth;
+      const height = canvasHeight;
+      const horizon = height * (.4 + gameState.pitch * .002);
+      const camera = {
+        x: gameState.x - Math.sin(gameState.yaw) * 6,
+        z: gameState.z - Math.cos(gameState.yaw) * 6,
+        sin: Math.sin(gameState.yaw),
+        cos: Math.cos(gameState.yaw),
+        eye: 2.7,
+        horizon,
+        focal: height * .92
+      };
+
+      const sky = ctx.createLinearGradient(0, 0, 0, height);
+      sky.addColorStop(0, "#83b5c3");
+      sky.addColorStop(.46, "#e8c99a");
+      sky.addColorStop(1, "#f5d69f");
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, width, height);
+
+      const sunX = width * .78 - Math.sin(gameState.yaw) * width * .08;
+      const sunY = height * .19;
+      const glow = ctx.createRadialGradient(sunX, sunY, 2, sunX, sunY, height * .2);
+      glow.addColorStop(0, "rgba(255,244,197,.8)");
+      glow.addColorStop(1, "rgba(255,222,159,0)");
+      ctx.fillStyle = glow;
+      ctx.fillRect(sunX - height * .21, sunY - height * .21, height * .42, height * .42);
+      ctx.fillStyle = "#fff0bc";
+      ctx.beginPath();
+      ctx.arc(sunX, sunY, Math.max(15, height * .032), 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#bd8b69";
+      ctx.beginPath();
+      ctx.moveTo(0, horizon * .98);
+      ctx.lineTo(width * .12, horizon * .56);
+      ctx.lineTo(width * .23, horizon * .77);
+      ctx.lineTo(width * .34, horizon * .37);
+      ctx.lineTo(width * .49, horizon * .82);
+      ctx.lineTo(width * .63, horizon * .48);
+      ctx.lineTo(width * .76, horizon * .76);
+      ctx.lineTo(width * .9, horizon * .32);
+      ctx.lineTo(width, horizon * .69);
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = "#d19b68";
+      ctx.beginPath();
+      ctx.moveTo(0, horizon * .94);
+      ctx.quadraticCurveTo(width * .17, horizon * .68, width * .34, horizon * .97);
+      ctx.quadraticCurveTo(width * .54, horizon * .68, width * .72, horizon * 1.02);
+      ctx.quadraticCurveTo(width * .88, horizon * .7, width, horizon * .95);
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      ctx.fill();
+
+      const dunes = ctx.createLinearGradient(0, horizon, 0, height);
+      dunes.addColorStop(0, "#e5b878");
+      dunes.addColorStop(.5, "#d99b58");
+      dunes.addColorStop(1, "#b87343");
+      ctx.fillStyle = dunes;
+      ctx.fillRect(0, horizon, width, height - horizon);
+      ctx.fillStyle = "#edc887";
+      ctx.beginPath();
+      ctx.moveTo(0, height * .72);
+      ctx.quadraticCurveTo(width * .23, height * .55, width * .48, height * .75);
+      ctx.quadraticCurveTo(width * .76, height * .91, width, height * .63);
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = "#c4864e";
+      ctx.beginPath();
+      ctx.moveTo(0, height * .86);
+      ctx.quadraticCurveTo(width * .24, height * .69, width * .5, height * .85);
+      ctx.quadraticCurveTo(width * .77, height * .97, width, height * .78);
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      ctx.fill();
+
+      projectedPolygon([
+        [-1.4, gameState.z + 1, .02], [1.4, gameState.z + 1, .02],
+        [5.2, gameState.z + 18, .02], [8.8, gameState.z + 36, .02],
+        [-8.8, gameState.z + 36, .02], [-5.2, gameState.z + 18, .02]
+      ], camera, "#d5a35f");
+      projectedPolygon([
+        [-.92, gameState.z + 1, .04], [.92, gameState.z + 1, .04],
+        [3.7, gameState.z + 18, .04], [6.4, gameState.z + 36, .04],
+        [-6.4, gameState.z + 36, .04], [-3.7, gameState.z + 18, .04]
+      ], camera, "#e8bd7c");
+
+      for (let index = 0; index < 7; index += 1) {
+        const x = ((seededValue(index + 41) * width - time * (18 + index * 3)) % (width + 100) + width + 100) % (width + 100) - 50;
+        const y = horizon * (.62 + seededValue(index + 57) * .32);
+        const scale = .35 + seededValue(index + 71) * .65;
+        ctx.fillStyle = index % 2 ? "#76563e" : "#8a6040";
+        ctx.fillRect(x, y, 7 * scale, 22 * scale);
+        ctx.beginPath();
+        ctx.arc(x + 3.5 * scale, y - 5 * scale, 12 * scale, Math.PI, 0);
+        ctx.fill();
+        ctx.fillRect(x - 9 * scale, y + 5 * scale, 25 * scale, 4 * scale);
+      }
+
+      for (let index = 0; index < 90; index += 1) {
+        const seed = index + 1;
+        const speed = 34 + seededValue(seed * 3) * 95;
+        const x = ((seededValue(seed * 11) * width - time * speed) % (width + 30) + width + 30) % (width + 30) - 15;
+        const y = horizon + seededValue(seed * 5) * (height * .57) + Math.sin(time * 1.7 + seed) * 8;
+        const size = 1 + seededValue(seed * 13) * 3.5;
+        ctx.fillStyle = `rgba(255, 239, 205, ${.18 + seededValue(seed * 17) * .42})`;
+        ctx.beginPath();
+        ctx.ellipse(x, y, size * 1.9, size * .72, -.12, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      ctx.lineCap = "round";
+      for (let index = 0; index < 12; index += 1) {
+        const seed = index + 1;
+        const length = 28 + seededValue(seed * 23) * 88;
+        const x = ((seededValue(seed * 29) * width - time * (72 + index * 6)) % (width + length) + width + length) % (width + length) - length;
+        const y = horizon * (.9 + seededValue(seed * 31) * .8);
+        ctx.strokeStyle = `rgba(255, 241, 214, ${.18 + seededValue(seed * 37) * .24})`;
+        ctx.lineWidth = 1 + seededValue(seed * 41) * 2;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.quadraticCurveTo(x + length * .5, y - 5, x + length, y - 1);
+        ctx.stroke();
+      }
+
+      for (let index = 0; index < 3; index += 1) {
+        const seed = index + 1;
+        const radius = (30 + index * 10) * Math.min(width / 900, 1.2);
+        const cycle = width + radius * 2 + 40;
+        const x = ((time * (54 + index * 19) + seed * width * .42) % cycle) - 120;
+        const y = height * (.82 + index * .035) + Math.sin(time * 2.4 + seed) * 9;
+        const rotation = time * (2.1 + index * .35) * (index % 2 ? -1 : 1);
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(rotation);
+        ctx.strokeStyle = index === 1 ? "#795039" : "#8e5b37";
+        ctx.lineWidth = Math.max(1.5, radius * .12);
+        ctx.beginPath();
+        ctx.arc(0, 0, radius, 0, Math.PI * 2);
+        for (let spoke = 0; spoke < 8; spoke += 1) {
+          const angle = spoke * Math.PI / 4;
+          ctx.moveTo(Math.cos(angle) * radius * .15, Math.sin(angle) * radius * .15);
+          ctx.quadraticCurveTo(Math.cos(angle + .35) * radius * .8, Math.sin(angle + .35) * radius * .8, Math.cos(angle) * radius, Math.sin(angle) * radius);
+        }
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.fillStyle = "rgba(202, 139, 75, .2)";
+        ctx.beginPath();
+        ctx.ellipse(x - radius * .3, y + radius * .7, radius * 1.45, radius * .25, 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      drawStageBridge(camera);
+      drawCombat(camera, time);
+      drawCover(camera);
+      drawCharacter(moving, time);
+      ctx.fillStyle = "rgba(255, 247, 220, .88)";
+      ctx.beginPath();
+      ctx.arc(width / 2, height * .51, 2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawCrystalLandscape(time, moving) {
+      if (!canvasWidth || !canvasHeight) return;
+      const ctx = gameContext;
+      const width = canvasWidth;
+      const height = canvasHeight;
+      const horizon = height * (.36 + gameState.pitch * .002);
+      const camera = {
+        x: gameState.x - Math.sin(gameState.yaw) * 6,
+        z: gameState.z - Math.cos(gameState.yaw) * 6,
+        sin: Math.sin(gameState.yaw),
+        cos: Math.cos(gameState.yaw),
+        eye: 2.7,
+        horizon,
+        focal: height * .92
+      };
+      const sky = ctx.createLinearGradient(0, 0, 0, height);
+      sky.addColorStop(0, "#343b75");
+      sky.addColorStop(.52, "#7a71a8");
+      sky.addColorStop(1, "#e4cbe0");
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, width, height);
+      for (let star = 0; star < 55; star += 1) {
+        const x = seededValue(star + 221) * width;
+        const y = seededValue(star + 313) * horizon * .85;
+        ctx.fillStyle = `rgba(255,255,255,${.35 + seededValue(star + 477) * .55})`;
+        ctx.beginPath();
+        ctx.arc(x, y, .7 + seededValue(star + 529) * 1.5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      const ground = ctx.createLinearGradient(0, horizon, 0, height);
+      ground.addColorStop(0, "#8d7ba3");
+      ground.addColorStop(.55, "#625a8b");
+      ground.addColorStop(1, "#373657");
+      ctx.fillStyle = ground;
+      ctx.fillRect(0, horizon, width, height - horizon);
+      projectedPolygon([
+        [-2, gameState.z + 1, .05], [2, gameState.z + 1, .05],
+        [7, gameState.z + 50, .05], [-7, gameState.z + 50, .05]
+      ], camera, "#887bb1", "#d9c8ef");
+
+      const firstRow = Math.floor((gameState.z - 12) / 30);
+      for (let row = firstRow; row < firstRow + 4; row += 1) {
+        for (let index = 0; index < 9; index += 1) {
+          const seed = row * 37 + index * 13 + 501;
+          const x = (seededValue(seed) - .5) * 29;
+          const z = row * 30 + 8 + seededValue(seed + 11) * 22;
+          const floatHeight = 2.4 + seededValue(seed + 23) * 5 + Math.sin(time * 1.15 + seed) * .55;
+          const point = projectPoint(x, z, floatHeight, camera);
+          if (!point || point.x < -50 || point.x > width + 50) continue;
+          const radius = Math.max(4, Math.min(34, point.scale * .62));
+          const glow = ctx.createRadialGradient(point.x, point.y, 1, point.x, point.y, radius * 2);
+          glow.addColorStop(0, "rgba(224, 225, 255, .36)");
+          glow.addColorStop(1, "rgba(176, 157, 255, 0)");
+          ctx.fillStyle = glow;
+          ctx.fillRect(point.x - radius * 2, point.y - radius * 2, radius * 4, radius * 4);
+          const crystal = ctx.createLinearGradient(point.x - radius, point.y, point.x + radius, point.y);
+          crystal.addColorStop(0, "#7daee0");
+          crystal.addColorStop(.48, "#e4d7ff");
+          crystal.addColorStop(1, "#9d83db");
+          ctx.fillStyle = crystal;
+          ctx.strokeStyle = "#f4edff";
+          ctx.lineWidth = Math.max(1, radius * .08);
+          ctx.beginPath();
+          ctx.moveTo(point.x, point.y - radius * 1.55);
+          ctx.lineTo(point.x + radius * .72, point.y - radius * .45);
+          ctx.lineTo(point.x + radius * .52, point.y + radius * .9);
+          ctx.lineTo(point.x, point.y + radius * 1.3);
+          ctx.lineTo(point.x - radius * .55, point.y + radius * .75);
+          ctx.lineTo(point.x - radius * .7, point.y - radius * .45);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+          ctx.strokeStyle = "rgba(255,255,255,.7)";
+          ctx.beginPath();
+          ctx.moveTo(point.x, point.y - radius * 1.4);
+          ctx.lineTo(point.x - radius * .1, point.y + radius * 1.1);
+          ctx.stroke();
+        }
+      }
+
+      drawStageBridge(camera);
+      drawCombat(camera, time);
+      drawCover(camera);
+      drawCharacter(moving, time);
+      ctx.fillStyle = "rgba(255, 247, 255, .9)";
+      ctx.beginPath();
+      ctx.arc(width / 2, height * .51, 2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawMitochondrionLandscape(time, moving) {
+      if (!canvasWidth || !canvasHeight) return;
+      const ctx = gameContext;
+      const width = canvasWidth;
+      const height = canvasHeight;
+      const sky = ctx.createLinearGradient(0, 0, 0, height);
+      sky.addColorStop(0, "#562d4d");
+      sky.addColorStop(.5, "#a94e54");
+      sky.addColorStop(1, "#e7a469");
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, width, height);
+      const coreX = width * .5 - Math.sin(gameState.yaw) * width * .04;
+      const coreY = height * .39;
+      const glow = ctx.createRadialGradient(coreX, coreY, 2, coreX, coreY, height * .42);
+      glow.addColorStop(0, "rgba(255, 225, 141, .54)");
+      glow.addColorStop(1, "rgba(247, 128, 79, 0)");
+      ctx.fillStyle = glow;
+      ctx.fillRect(coreX - height * .43, coreY - height * .43, height * .86, height * .86);
+
+      const organelle = ctx.createLinearGradient(0, coreY - height * .16, 0, coreY + height * .16);
+      organelle.addColorStop(0, "#ffd986");
+      organelle.addColorStop(.4, "#e77949");
+      organelle.addColorStop(1, "#913d4d");
+      ctx.fillStyle = organelle;
+      ctx.strokeStyle = "#ffca77";
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.moveTo(width * .13, coreY);
+      ctx.bezierCurveTo(width * .18, coreY - height * .25, width * .35, coreY - height * .15, width * .5, coreY - height * .19);
+      ctx.bezierCurveTo(width * .69, coreY - height * .24, width * .83, coreY - height * .12, width * .88, coreY);
+      ctx.bezierCurveTo(width * .82, coreY + height * .22, width * .66, coreY + height * .15, width * .5, coreY + height * .2);
+      ctx.bezierCurveTo(width * .32, coreY + height * .24, width * .18, coreY + height * .13, width * .13, coreY);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.save();
+      ctx.beginPath();
+      ctx.ellipse(width * .5, coreY, width * .37, height * .17, 0, 0, Math.PI * 2);
+      ctx.clip();
+      ctx.strokeStyle = "rgba(255, 236, 171, .75)";
+      ctx.lineWidth = 5;
+      for (let fold = 0; fold < 7; fold += 1) {
+        const x = width * (.24 + fold * .087) + Math.sin(time * .65 + fold) * 3;
+        ctx.beginPath();
+        ctx.moveTo(x, coreY - height * .14);
+        ctx.bezierCurveTo(x - width * .06, coreY - height * .04, x + width * .06, coreY + height * .02, x, coreY + height * .14);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      const ground = ctx.createLinearGradient(0, height * .57, 0, height);
+      ground.addColorStop(0, "#b86f58");
+      ground.addColorStop(1, "#572f4e");
+      ctx.fillStyle = ground;
+      ctx.fillRect(0, height * .57, width, height * .43);
+      ctx.fillStyle = "rgba(255, 222, 147, .35)";
+      ctx.beginPath();
+      ctx.moveTo(width * .35, height);
+      ctx.lineTo(width * .46, height * .55);
+      ctx.lineTo(width * .54, height * .55);
+      ctx.lineTo(width * .65, height);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = "#fff0bc";
+      ctx.font = "800 14px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("MITOCHONDRION · FINISH", coreX, coreY + height * .31);
+      drawCharacter(moving, time);
+      ctx.fillStyle = "rgba(255, 247, 220, .9)";
+      ctx.beginPath();
+      ctx.arc(width / 2, height * .51, 2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawCurrentStage(time, moving) {
+      if (gameState.location === "ice") drawIceLandscape(time, moving);
+      else if (gameState.location === "desert") drawDesertLandscape(time, moving);
+      else if (gameState.location === "wall") drawWallMaze(time, moving);
+      else if (gameState.location === "crystals") drawCrystalLandscape(time, moving);
+      else if (gameState.location === "mitochondrion") drawMitochondrionLandscape(time, moving);
+      else drawLandscape(time, moving);
+    }
+
+    function enterStage(index, timestamp, position = null) {
+      const stage = stageSequence[index];
+      gameState.stageIndex = index;
+      gameState.location = stage.id;
+      gameState.x = position?.x ?? 0;
+      gameState.z = position?.z ?? 0;
+      gameState.yaw = position?.yaw ?? 0;
+      gameState.pitch = 0;
+      gameState.lastTime = timestamp;
+      gameState.bridgeHint = "";
+      gameSubtitle.textContent = stage.subtitle;
+      gameLocation.textContent = stage.title;
+      gameDialog.setAttribute("aria-label", `${stage.title}, stage ${index + 1} of 6`);
+      gameCanvas.setAttribute("aria-label", `${stage.title}. Use WASD or arrow keys to move, Q or E to turn, and cross the bridge to continue.`);
+      if (index < stageSequence.length - 1) {
+        resetCombat();
+        if (stage.id === "wall") {
+          gameState.enemies = [];
+          gameState.wave = 0;
+          gameState.stageCleared = true;
+          gameSubtitle.textContent = "Stage 4 · Navigate the maze and find the bridge at its far end";
+          updateGameStats();
+        }
+      } else {
+        gameState.stageCleared = true;
+        gameState.enemies = [];
+        gameState.playerShots = [];
+        gameState.enemyShots = [];
+        gameState.wave = 0;
+        gameState.defeated = 0;
+        gameState.gameOver = false;
+        gameState.paused = false;
+        gameState.hidden = false;
+        gameState.coverSpot = null;
+        gamePausePanel.hidden = true;
+        gamePauseToggle.textContent = "Pause";
+        gamePauseToggle.setAttribute("aria-label", "Pause game");
+        document.querySelector("#game-restart").textContent = "Play again";
+        updateGameStats();
+      }
+      drawCurrentStage(timestamp / 1000, false);
+      drawGameMinimap();
+    }
+
+    function finishJourney() {
+      if (gameState.gameOver) return;
+      gameState.gameOver = true;
+      checkpointStageIndex = 0;
+      triesRemaining = maxStageTries;
+      saveProgress();
+      updateHomeStatus();
+      gameSubtitle.textContent = "You reached the mitochondrion. The cell journey is complete!";
+      gameResultTitle.textContent = "Cell journey complete!";
+      document.querySelector("#game-restart").textContent = "Play again";
+      updateGameStats();
+      gameResult.hidden = false;
+    }
+
+    function gameLoop(timestamp) {
+      if (!gameDialog.open || gameState.paused) return;
+      if (!gameState.lastTime) gameState.lastTime = timestamp;
+      const delta = Math.min((timestamp - gameState.lastTime) / 1000, .05);
+      gameState.lastTime = timestamp;
+      const forward = !gameState.gameOver && !gameState.hidden && (pressedKeys.has("w") || pressedKeys.has("arrowup") || pressedTouches.has("forward"));
+      const backward = !gameState.gameOver && !gameState.hidden && (pressedKeys.has("s") || pressedKeys.has("arrowdown") || pressedTouches.has("back"));
+      const left = !gameState.gameOver && !gameState.hidden && (pressedKeys.has("a") || pressedKeys.has("arrowleft") || pressedTouches.has("left"));
+      const right = !gameState.gameOver && !gameState.hidden && (pressedKeys.has("d") || pressedKeys.has("arrowright") || pressedTouches.has("right"));
+      const turnLeft = !gameState.gameOver && pressedKeys.has("q");
+      const turnRight = !gameState.gameOver && pressedKeys.has("e");
+      const speed = gameState.speedUntil > timestamp / 1000 ? 14.5 : 8.5;
+      const direction = Number(forward) - Number(backward);
+      const strafe = Number(right) - Number(left);
+      gameState.yaw += (Number(turnRight) - Number(turnLeft)) * delta * 1.7;
+      const nextX = gameState.x + (Math.sin(gameState.yaw) * direction + Math.cos(gameState.yaw) * strafe) * speed * delta;
+      const nextZ = gameState.z + (Math.cos(gameState.yaw) * direction - Math.sin(gameState.yaw) * strafe) * speed * delta;
+      if (gameState.location === "wall") {
+        if (canMoveInMaze(nextX, gameState.z)) gameState.x = nextX;
+        if (canMoveInMaze(gameState.x, nextZ)) gameState.z = nextZ;
+      } else {
+        gameState.x = nextX;
+        gameState.z = nextZ;
+      }
+      gameState.walking = direction !== 0 || strafe !== 0 ? gameState.walking + delta : 0;
+      if (gameState.stageIndex < stageSequence.length - 1) updateCombat(timestamp / 1000, delta);
+      if (gameState.stageIndex === stageSequence.length - 1 && gameState.z >= 22) {
+        finishJourney();
+      } else if (gameState.stageIndex < stageSequence.length - 1 && gameState.z >= getStageGateZ()) {
+        const laneWidth = gameState.location === "wall" ? 1.25 : 3.05;
+        if (!gameState.stageCleared) {
+          gameState.z = getStageGateZ() - .2;
+          if (gameState.bridgeHint !== "locked") {
+            gameSubtitle.textContent = "The bridge is blocked. Clear both virus waves to open it.";
+            gameState.bridgeHint = "locked";
+          }
+        } else if (Math.abs(gameState.x) > laneWidth) {
+          gameState.z = getStageGateZ() - .2;
+          if (gameState.bridgeHint !== "align") {
+            gameSubtitle.textContent = "Line up with the bridge opening to continue.";
+            gameState.bridgeHint = "align";
+          }
+        } else {
+          checkpointStageIndex = gameState.stageIndex + 1;
+          triesRemaining = maxStageTries;
+          resumePosition = null;
+          saveProgress();
+          enterStage(checkpointStageIndex, timestamp);
+          return;
+        }
+      }
+      drawCurrentStage(timestamp / 1000, direction !== 0 || strafe !== 0);
+      drawGameMinimap();
+      if (Object.values(gameState.reloadUntil).some((reloadUntil) => reloadUntil > 0)) updateGameStats();
+    }
+
+    function startJourney(startStage = checkpointStageIndex, resetProgress = false) {
+      if (resetProgress) {
+        checkpointStageIndex = startStage;
+        triesRemaining = maxStageTries;
+        if (resumePosition?.stageIndex !== startStage) resumePosition = null;
+        saveProgress();
+        updateHomeStatus();
+      }
+      if (triesRemaining === 0) return;
+      pressedKeys.clear();
+      pressedTouches.clear();
+      if (gameDialog.open) window.clearInterval(gameState.frame);
+      else gameDialog.showModal();
+      homeScreen.hidden = true;
+      homeMessage.textContent = "Six wild cell worlds. One tiny hero. Keep moving.";
+      homePlayButton.textContent = "Play";
+      activeEntry = ribosomeEntry;
+      resizeGameCanvas();
+      gameState.paused = false;
+      gamePausePanel.hidden = true;
+      gamePauseToggle.textContent = "Pause";
+      gamePauseToggle.setAttribute("aria-label", "Pause game");
+      document.querySelector("#game-restart").textContent = "Try again";
+      const position = resumePosition?.stageIndex === startStage ? resumePosition : null;
+      enterStage(startStage, performance.now(), position);
+      gameCanvas.focus({ preventScroll: true });
+      gameState.frame = window.setInterval(() => gameLoop(performance.now()), 33);
+    }
+
+    ribosomeEntry.addEventListener("click", () => startJourney(0, true));
+    homePlayButton.addEventListener("click", () => startJourney(checkpointStageIndex));
+    homeRestartButton.addEventListener("click", () => startJourney(checkpointStageIndex, true));
+
+    document.querySelector("#game-exit").addEventListener("click", () => gameDialog.close());
+    document.querySelector("#game-restart").addEventListener("click", () => startJourney(checkpointStageIndex));
+    gamePauseToggle.addEventListener("click", togglePause);
+    gameResumeButton.addEventListener("click", togglePause);
+    gameFireButton.addEventListener("click", firePlayerShot);
+    gameHideButton.addEventListener("click", toggleHide);
+    speedButton.addEventListener("click", useSpeedBoost);
+    shieldButton.addEventListener("click", useShield);
+    armorRefillButton.addEventListener("click", refillArmor);
+    healthRefillButton.addEventListener("click", refillHealth);
+    weaponButtons.forEach((button) => button.addEventListener("click", () => selectWeapon(button.dataset.weapon)));
+    gameDialog.addEventListener("close", () => {
+      window.clearInterval(gameState.frame);
+      pressedKeys.clear();
+      pressedTouches.clear();
+      pointerX = null;
+      gameState.paused = false;
+      gamePausePanel.hidden = true;
+      document.querySelectorAll(".game-pad button").forEach((button) => button.classList.remove("is-held"));
+      activeEntry.focus();
+    });
+    window.addEventListener("resize", () => {
+      positionRibosomeEntry();
+      if (gameDialog.open) resizeGameCanvas();
+    });
+
+    window.addEventListener("keydown", (event) => {
+      if (!gameDialog.open) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        togglePause();
+        return;
+      }
+      if (gameState.paused) return;
+      if (event.code === "Space") {
+        if (event.target instanceof HTMLButtonElement) return;
+        event.preventDefault();
+        if (!event.repeat) firePlayerShot();
+        return;
+      }
+      const key = event.key.toLowerCase();
+      if (event.code === "ShiftLeft" || event.code === "ShiftRight") {
+        event.preventDefault();
+        if (!event.repeat) useSpeedBoost();
+        return;
+      }
+      if (key === "f") {
+        event.preventDefault();
+        if (!event.repeat) useShield();
+        return;
+      }
+      if (key === "c") {
+        event.preventDefault();
+        if (!event.repeat) toggleHide();
+        return;
+      }
+      if (key === "1" || key === "2" || key === "3") {
+        event.preventDefault();
+        selectWeapon(["blaster", "rapid", "pulse"][Number(key) - 1]);
+        return;
+      }
+      if (key === "4") {
+        event.preventDefault();
+        if (!event.repeat) refillArmor();
+        return;
+      }
+      if (key === "5") {
+        event.preventDefault();
+        if (!event.repeat) refillHealth();
+        return;
+      }
+      if (["w", "a", "s", "d", "q", "e", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(key)) {
+        event.preventDefault();
+        pressedKeys.add(key);
+      }
+    });
+    window.addEventListener("keyup", (event) => pressedKeys.delete(event.key.toLowerCase()));
+    window.addEventListener("blur", () => pressedKeys.clear());
+
+    gameCanvas.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "mouse") {
+        firePlayerShot();
+        pointerX = event.clientX;
+        gameCanvas.setPointerCapture(event.pointerId);
+      }
+    });
+    gameCanvas.addEventListener("pointermove", (event) => {
+      if (pointerX === null) return;
+      const delta = event.clientX - pointerX;
+      pointerX = event.clientX;
+      gameState.yaw += delta * .004;
+    });
+    gameCanvas.addEventListener("pointerup", () => { pointerX = null; });
+    gameCanvas.addEventListener("pointercancel", () => { pointerX = null; });
+
+    document.querySelectorAll(".game-pad button[data-move]").forEach((button) => {
+      const start = (event) => {
+        if (gameState.paused) return;
+        event.preventDefault();
+        pressedTouches.add(button.dataset.move);
+        button.classList.add("is-held");
+        button.setPointerCapture(event.pointerId);
+      };
+      const stop = () => {
+        pressedTouches.delete(button.dataset.move);
+        button.classList.remove("is-held");
+      };
+      button.addEventListener("pointerdown", start);
+      button.addEventListener("pointerup", stop);
+      button.addEventListener("pointercancel", stop);
+      button.addEventListener("lostpointercapture", stop);
+      button.addEventListener("contextmenu", (event) => event.preventDefault());
+    });
+  </script>
+</body>
+</html>
